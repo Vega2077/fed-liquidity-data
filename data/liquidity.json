@@ -1,9 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T04:57:03Z",
+  "schema": 2,
+  "generated_at": "2026-12-01T07:19:18Z",
   "mode": "fred-csv",
-  "start": "2021-11-28",
+  "start": "2021-12-01",
   "latest_week": "2026-11-25",
+  "latest_day": "2026-11-30",
   "series": {
    "total_assets": "WALCL",
    "tga": "WDTGAL",
@@ -19,6 +21,10 @@
    "effr": "EFFR",
    "sp500": "SP500",
    "ndx": "NASDAQ100",
+   "dgs10": "DGS10",
+   "tp10": "THREEFYTP10",
+   "usd_broad": "DTWEXBGS",
+   "usdjpy": "DEXJPUS",
    "tga_dts": "Treasury DTS operating_cash_balance"
   },
   "missing": [],
@@ -28,7 +34,15 @@
    "sofr_iorb_spread_bp": 0,
    "srp_alert_bn": 10,
    "net_liq_4w_alert_bn": -100,
-   "tga_4w_build_bn": 100
+   "tga_4w_build_bn": 100,
+   "level_band_bn": 50,
+   "stress_easing_bp": 2,
+   "yen_20d_watch_pct": 3,
+   "yen_20d_alert_pct": 5,
+   "tp_20d_watch_bp": 30,
+   "tp_20d_alert_bp": 50,
+   "ust10_20d_watch_bp": 40,
+   "usd_20d_watch_pct": 3
   }
  },
  "weekly": [
@@ -3689,2517 +3703,4339 @@
  ],
  "daily": [
   {
+   "date": "2025-10-01",
+   "sofr": 4.2,
+   "effr": 4.09,
+   "dgs10": 4.12,
+   "tp10": 0.4872,
+   "usd_broad": 120.1502,
+   "usdjpy": 147.16,
+   "iorb": 4.15,
+   "spread_bp": 5.0,
+   "on_rrp": 10.179,
+   "srp": 0.0,
+   "tga_dts": 819.378,
+   "net_liq_est": 5757.562
+  },
+  {
+   "date": "2025-10-02",
+   "sofr": 4.2,
+   "effr": 4.09,
+   "dgs10": 4.1,
+   "tp10": 0.4777,
+   "usd_broad": 120.4296,
+   "usdjpy": 147.35,
+   "iorb": 4.15,
+   "spread_bp": 5.0,
+   "on_rrp": 8.436,
+   "srp": 0.003,
+   "tga_dts": 823.845,
+   "net_liq_est": 5754.838
+  },
+  {
+   "date": "2025-10-03",
+   "sofr": 4.18,
+   "effr": 4.09,
+   "dgs10": 4.13,
+   "tp10": 0.49,
+   "usd_broad": 120.0881,
+   "usdjpy": 147.33,
+   "iorb": 4.15,
+   "spread_bp": 3.0,
+   "on_rrp": 25.392,
+   "srp": 0.105,
+   "tga_dts": 798.367,
+   "net_liq_est": 5763.36
+  },
+  {
+   "date": "2025-10-06",
+   "sofr": 4.15,
+   "effr": 4.09,
+   "dgs10": 4.18,
+   "tp10": 0.5103,
+   "usd_broad": 120.2722,
+   "usdjpy": 150.02,
+   "iorb": 4.15,
+   "spread_bp": 0.0,
+   "on_rrp": 21.776,
+   "srp": 0.02,
+   "tga_dts": 815.262,
+   "net_liq_est": 5750.081
+  },
+  {
+   "date": "2025-10-07",
+   "sofr": 4.14,
+   "effr": 4.09,
+   "dgs10": 4.14,
+   "tp10": 0.5005,
+   "usd_broad": 120.4884,
+   "usdjpy": 151.17,
+   "iorb": 4.15,
+   "spread_bp": -1.0,
+   "on_rrp": 4.622,
+   "srp": 0.002,
+   "tga_dts": 823.736,
+   "net_liq_est": 5758.761
+  },
+  {
+   "date": "2025-10-08",
+   "sofr": 4.12,
+   "effr": 4.1,
+   "dgs10": 4.13,
+   "tp10": 0.5018,
+   "usd_broad": 120.7766,
+   "usdjpy": 152.72,
+   "iorb": 4.15,
+   "spread_bp": -3.0,
+   "on_rrp": 5.231,
+   "srp": 0.098,
+   "tga_dts": 794.054,
+   "net_liq_est": 5791.53
+  },
+  {
+   "date": "2025-10-09",
+   "sofr": 4.13,
+   "effr": 4.1,
+   "dgs10": 4.14,
+   "tp10": 0.5048,
+   "usd_broad": 121.0902,
+   "usdjpy": 153.05,
+   "iorb": 4.15,
+   "spread_bp": -2.0,
+   "on_rrp": 4.496,
+   "srp": 0.002,
+   "tga_dts": 796.023,
+   "net_liq_est": 5790.296
+  },
+  {
+   "date": "2025-10-10",
+   "sofr": 4.15,
+   "effr": 4.1,
+   "dgs10": 4.05,
+   "tp10": 0.4694,
+   "usd_broad": 121.1163,
+   "usdjpy": 151.94,
+   "iorb": 4.15,
+   "spread_bp": 0.0,
+   "on_rrp": 4.124,
+   "srp": 0.0,
+   "tga_dts": 794.452,
+   "net_liq_est": 5792.239
+  },
+  {
+   "date": "2025-10-14",
+   "sofr": 4.19,
+   "effr": 4.1,
+   "dgs10": 4.03,
+   "tp10": 0.4465,
+   "usd_broad": 121.1822,
+   "usdjpy": 151.77,
+   "iorb": 4.15,
+   "spread_bp": 4.0,
+   "on_rrp": 3.516,
+   "srp": 0.0,
+   "tga_dts": 841.366,
+   "net_liq_est": 5745.933
+  },
+  {
+   "date": "2025-10-15",
+   "sofr": 4.29,
+   "effr": 4.1,
+   "dgs10": 4.05,
+   "tp10": 0.4496,
+   "usd_broad": 120.8642,
+   "usdjpy": 151.21,
+   "iorb": 4.15,
+   "spread_bp": 14.0,
+   "on_rrp": 5.484,
+   "srp": 6.75,
+   "tga_dts": 851.952,
+   "net_liq_est": 5739.018
+  },
+  {
+   "date": "2025-10-16",
+   "sofr": 4.3,
+   "effr": 4.11,
+   "dgs10": 3.99,
+   "tp10": 0.4205,
+   "usd_broad": 120.6698,
+   "usdjpy": 150.75,
+   "iorb": 4.15,
+   "spread_bp": 15.0,
+   "on_rrp": 6.96,
+   "srp": 8.35,
+   "tga_dts": 899.682,
+   "net_liq_est": 5689.812
+  },
+  {
+   "date": "2025-10-17",
+   "sofr": 4.18,
+   "effr": 4.11,
+   "dgs10": 4.02,
+   "tp10": 0.4311,
+   "usd_broad": 120.7028,
+   "usdjpy": 150.33,
+   "iorb": 4.15,
+   "spread_bp": 3.0,
+   "on_rrp": 4.102,
+   "srp": 0.0,
+   "tga_dts": 905.393,
+   "net_liq_est": 5686.959
+  },
+  {
+   "date": "2025-10-20",
+   "sofr": 4.16,
+   "effr": 4.11,
+   "dgs10": 4.0,
+   "tp10": 0.4307,
+   "usd_broad": 120.6209,
+   "usdjpy": 150.59,
+   "iorb": 4.15,
+   "spread_bp": 1.0,
+   "on_rrp": 5.931,
+   "srp": 2.001,
+   "tga_dts": 905.754,
+   "net_liq_est": 5684.769
+  },
+  {
    "date": "2025-10-21",
    "sofr": 4.23,
-   "iorb": 4.15,
    "effr": 4.11,
+   "dgs10": 3.98,
+   "tp10": 0.4221,
+   "usd_broad": 120.8895,
+   "usdjpy": 151.72,
+   "iorb": 4.15,
    "spread_bp": 8.0,
    "on_rrp": 4.699,
-   "srp": 3.0
+   "srp": 3.0,
+   "tga_dts": 929.315,
+   "net_liq_est": 5662.44
   },
   {
    "date": "2025-10-22",
    "sofr": 4.21,
-   "iorb": 4.15,
    "effr": 4.11,
+   "dgs10": 3.97,
+   "tp10": 0.4189,
+   "usd_broad": 120.8958,
+   "usdjpy": 151.79,
+   "iorb": 4.15,
    "spread_bp": 6.0,
    "on_rrp": 4.005,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 905.074,
+   "net_liq_est": 5680.454
   },
   {
    "date": "2025-10-23",
    "sofr": 4.24,
-   "iorb": 4.15,
    "effr": 4.11,
+   "dgs10": 4.01,
+   "tp10": 0.4366,
+   "usd_broad": 120.9531,
+   "usdjpy": 152.72,
+   "iorb": 4.15,
    "spread_bp": 9.0,
    "on_rrp": 6.941,
-   "srp": 3.003
+   "srp": 3.003,
+   "tga_dts": 944.965,
+   "net_liq_est": 5637.627
   },
   {
    "date": "2025-10-24",
    "sofr": 4.24,
-   "iorb": 4.15,
    "effr": 4.11,
+   "dgs10": 4.02,
+   "tp10": 0.4441,
+   "usd_broad": 120.9345,
+   "usdjpy": 152.82,
+   "iorb": 4.15,
    "spread_bp": 9.0,
    "on_rrp": 2.435,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 942.495,
+   "net_liq_est": 5644.603
   },
   {
    "date": "2025-10-27",
    "sofr": 4.27,
-   "iorb": 4.15,
    "effr": 4.12,
+   "dgs10": 4.01,
+   "tp10": 0.4504,
+   "usd_broad": 120.7988,
+   "usdjpy": 153.09,
+   "iorb": 4.15,
    "spread_bp": 12.0,
    "on_rrp": 10.642,
-   "srp": 8.4
+   "srp": 8.4,
+   "tga_dts": 964.762,
+   "net_liq_est": 5614.129
   },
   {
    "date": "2025-10-28",
    "sofr": 4.31,
-   "iorb": 4.15,
    "effr": 4.12,
+   "dgs10": 3.99,
+   "tp10": 0.4483,
+   "usd_broad": 120.6361,
+   "usdjpy": 152.14,
+   "iorb": 4.15,
    "spread_bp": 16.0,
    "on_rrp": 14.096,
-   "srp": 7.753
+   "srp": 7.753,
+   "tga_dts": 984.857,
+   "net_liq_est": 5590.58
   },
   {
    "date": "2025-10-29",
    "sofr": 4.27,
-   "iorb": 4.15,
    "effr": 4.12,
+   "dgs10": 4.08,
+   "tp10": 0.4795,
+   "usd_broad": 120.5312,
+   "usdjpy": 151.91,
+   "iorb": 4.15,
    "spread_bp": 12.0,
    "on_rrp": 19.504,
-   "srp": 10.311
+   "srp": 10.311,
+   "tga_dts": 983.859,
+   "net_liq_est": 5583.671
   },
   {
    "date": "2025-10-30",
    "sofr": 4.04,
-   "iorb": 3.9,
    "effr": 3.87,
+   "dgs10": 4.11,
+   "tp10": 0.4947,
+   "usd_broad": 121.2832,
+   "usdjpy": 154.17,
+   "iorb": 3.9,
    "spread_bp": 14.0,
    "on_rrp": 19.166,
-   "srp": 6.2
+   "srp": 6.2,
+   "tga_dts": 1000.632,
+   "net_liq_est": 5567.236
   },
   {
    "date": "2025-10-31",
    "sofr": 4.22,
-   "iorb": 3.9,
    "effr": 3.86,
+   "dgs10": 4.11,
+   "tp10": 0.4975,
+   "usd_broad": 121.3859,
+   "usdjpy": 154.05,
+   "iorb": 3.9,
    "spread_bp": 32.0,
    "on_rrp": 51.802,
-   "srp": 50.35
+   "srp": 50.35,
+   "tga_dts": 926.328,
+   "net_liq_est": 5608.904
   },
   {
    "date": "2025-11-03",
    "sofr": 4.13,
-   "iorb": 3.9,
    "effr": 3.87,
+   "dgs10": 4.13,
+   "tp10": 0.4979,
+   "usd_broad": 121.4512,
+   "usdjpy": 154.13,
+   "iorb": 3.9,
    "spread_bp": 23.0,
    "on_rrp": 23.792,
-   "srp": 22.0
+   "srp": 22.0,
+   "tga_dts": 924.957,
+   "net_liq_est": 5638.285
   },
   {
    "date": "2025-11-04",
    "sofr": 4.0,
-   "iorb": 3.9,
    "effr": 3.87,
+   "dgs10": 4.1,
+   "tp10": 0.4889,
+   "usd_broad": 121.8271,
+   "usdjpy": 153.55,
+   "iorb": 3.9,
    "spread_bp": 10.0,
    "on_rrp": 16.983,
-   "srp": 4.802
+   "srp": 4.802,
+   "tga_dts": 939.584,
+   "net_liq_est": 5630.467
   },
   {
    "date": "2025-11-05",
    "sofr": 3.91,
-   "iorb": 3.9,
    "effr": 3.87,
+   "dgs10": 4.17,
+   "tp10": 0.5144,
+   "usd_broad": 121.8482,
+   "usdjpy": 154.11,
+   "iorb": 3.9,
    "spread_bp": 1.0,
    "on_rrp": 12.814,
-   "srp": 0.102
+   "srp": 0.102,
+   "tga_dts": 942.7,
+   "net_liq_est": 5617.218
   },
   {
    "date": "2025-11-06",
    "sofr": 3.92,
-   "iorb": 3.9,
    "effr": 3.87,
+   "dgs10": 4.11,
+   "tp10": 0.4951,
+   "usd_broad": 121.6948,
+   "usdjpy": 152.97,
+   "iorb": 3.9,
    "spread_bp": 2.0,
    "on_rrp": 10.754,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 953.555,
+   "net_liq_est": 5608.423
   },
   {
    "date": "2025-11-07",
    "sofr": 3.93,
-   "iorb": 3.9,
    "effr": 3.87,
+   "dgs10": 4.11,
+   "tp10": 0.4901,
+   "usd_broad": 121.388,
+   "usdjpy": 153.06,
+   "iorb": 3.9,
    "spread_bp": 3.0,
    "on_rrp": 4.903,
-   "srp": 2.0
+   "srp": 2.0,
+   "tga_dts": 949.804,
+   "net_liq_est": 5618.025
   },
   {
    "date": "2025-11-10",
    "sofr": 3.95,
-   "iorb": 3.9,
    "effr": 3.87,
+   "dgs10": 4.13,
+   "tp10": 0.4993,
+   "usd_broad": 121.2984,
+   "usdjpy": 153.99,
+   "iorb": 3.9,
    "spread_bp": 5.0,
    "on_rrp": 7.152,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 965.301,
+   "net_liq_est": 5600.279
   },
   {
    "date": "2025-11-12",
    "sofr": 3.98,
-   "iorb": 3.9,
    "effr": 3.87,
+   "dgs10": 4.08,
+   "tp10": 0.4834,
+   "usd_broad": 121.0458,
+   "usdjpy": 154.64,
+   "iorb": 3.9,
    "spread_bp": 8.0,
    "on_rrp": 5.886,
-   "srp": 6.052
+   "srp": 6.052,
+   "tga_dts": 943.145,
+   "net_liq_est": 5631.431
   },
   {
    "date": "2025-11-13",
    "sofr": 4.0,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.11,
+   "tp10": 0.4928,
+   "usd_broad": 120.7725,
+   "usdjpy": 154.4,
+   "iorb": 3.9,
    "spread_bp": 10.0,
    "on_rrp": 3.761,
-   "srp": 3.9
+   "srp": 3.9,
+   "tga_dts": 961.929,
+   "net_liq_est": 5614.772
   },
   {
    "date": "2025-11-14",
    "sofr": 3.95,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.14,
+   "tp10": 0.5069,
+   "usd_broad": 120.9666,
+   "usdjpy": 154.64,
+   "iorb": 3.9,
    "spread_bp": 5.0,
    "on_rrp": 1.559,
-   "srp": 0.02
+   "srp": 0.02,
+   "tga_dts": 959.113,
+   "net_liq_est": 5619.79
   },
   {
    "date": "2025-11-17",
    "sofr": 4.0,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.13,
+   "tp10": 0.5034,
+   "usd_broad": 121.1146,
+   "usdjpy": 155.2,
+   "iorb": 3.9,
    "spread_bp": 10.0,
    "on_rrp": 3.172,
-   "srp": 5.573
+   "srp": 5.573,
+   "tga_dts": 924.961,
+   "net_liq_est": 5652.329
   },
   {
    "date": "2025-11-18",
    "sofr": 3.94,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.12,
+   "tp10": 0.4972,
+   "usd_broad": 121.2127,
+   "usdjpy": 155.44,
+   "iorb": 3.9,
    "spread_bp": 4.0,
    "on_rrp": 0.905,
-   "srp": 0.008
+   "srp": 0.008,
+   "tga_dts": 928.422,
+   "net_liq_est": 5651.135
   },
   {
    "date": "2025-11-19",
    "sofr": 3.91,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.13,
+   "tp10": 0.4991,
+   "usd_broad": 121.4978,
+   "usdjpy": 156.63,
+   "iorb": 3.9,
    "spread_bp": 1.0,
    "on_rrp": 1.129,
-   "srp": 0.006
+   "srp": 0.006,
+   "tga_dts": 900.832,
+   "net_liq_est": 5653.322
   },
   {
    "date": "2025-11-20",
    "sofr": 3.91,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.1,
+   "tp10": 0.4897,
+   "usd_broad": 121.6889,
+   "usdjpy": 157.41,
+   "iorb": 3.9,
    "spread_bp": 1.0,
    "on_rrp": 6.52,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 909.575,
+   "net_liq_est": 5639.188
   },
   {
    "date": "2025-11-21",
    "sofr": 3.93,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.06,
+   "tp10": 0.4718,
+   "usd_broad": 121.8653,
+   "usdjpy": 156.58,
+   "iorb": 3.9,
    "spread_bp": 3.0,
    "on_rrp": 2.503,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 892.074,
+   "net_liq_est": 5660.706
   },
   {
    "date": "2025-11-24",
    "sofr": 3.96,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.04,
+   "tp10": 0.4614,
+   "usd_broad": 121.9171,
+   "usdjpy": 156.94,
+   "iorb": 3.9,
    "spread_bp": 6.0,
    "on_rrp": 1.077,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 906.547,
+   "net_liq_est": 5647.659
   },
   {
    "date": "2025-11-25",
    "sofr": 4.01,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.01,
+   "tp10": 0.4468,
+   "usd_broad": 121.6335,
+   "usdjpy": 156.3,
+   "iorb": 3.9,
    "spread_bp": 11.0,
    "on_rrp": 2.314,
-   "srp": 10.6
+   "srp": 10.6,
+   "tga_dts": 931.736,
+   "net_liq_est": 5621.233
   },
   {
    "date": "2025-11-26",
    "sofr": 4.05,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.0,
+   "tp10": 0.4406,
+   "usd_broad": 121.2437,
+   "usdjpy": 156.38,
+   "iorb": 3.9,
    "spread_bp": 15.0,
    "on_rrp": 2.217,
-   "srp": 14.0
+   "srp": 14.0,
+   "tga_dts": 899.678,
+   "net_liq_est": 5650.524
   },
   {
    "date": "2025-11-28",
    "sofr": 4.12,
-   "iorb": 3.9,
    "effr": 3.89,
+   "dgs10": 4.02,
+   "tp10": 0.4507,
+   "usd_broad": 121.0527,
+   "usdjpy": 156.17,
+   "iorb": 3.9,
    "spread_bp": 22.0,
    "on_rrp": 7.561,
-   "srp": 24.4
+   "srp": 24.4,
+   "tga_dts": 956.014,
+   "net_liq_est": 5588.844
   },
   {
    "date": "2025-12-01",
    "sofr": 4.12,
-   "iorb": 3.9,
    "effr": 3.89,
+   "dgs10": 4.09,
+   "tp10": 0.4841,
+   "usd_broad": 120.9862,
+   "usdjpy": 155.28,
+   "iorb": 3.9,
    "spread_bp": 22.0,
    "on_rrp": 3.24,
-   "srp": 26.0
+   "srp": 26.0,
+   "tga_dts": 948.079,
+   "net_liq_est": 5601.1
   },
   {
    "date": "2025-12-02",
    "sofr": 4.01,
-   "iorb": 3.9,
    "effr": 3.89,
+   "dgs10": 4.09,
+   "tp10": 0.4933,
+   "usd_broad": 121.1467,
+   "usdjpy": 155.92,
+   "iorb": 3.9,
    "spread_bp": 11.0,
    "on_rrp": 5.62,
-   "srp": 10.257
+   "srp": 10.257,
+   "tga_dts": 935.847,
+   "net_liq_est": 5610.952
   },
   {
    "date": "2025-12-03",
    "sofr": 3.95,
-   "iorb": 3.9,
    "effr": 3.89,
+   "dgs10": 4.06,
+   "tp10": 0.4893,
+   "usd_broad": 120.7336,
+   "usdjpy": 155.17,
+   "iorb": 3.9,
    "spread_bp": 5.0,
    "on_rrp": 2.514,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 908.523,
+   "net_liq_est": 5624.744
   },
   {
    "date": "2025-12-04",
    "sofr": 3.92,
-   "iorb": 3.9,
    "effr": 3.89,
+   "dgs10": 4.11,
+   "tp10": 0.5137,
+   "usd_broad": 120.6766,
+   "usdjpy": 154.9,
+   "iorb": 3.9,
    "spread_bp": 2.0,
    "on_rrp": 2.233,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 878.666,
+   "net_liq_est": 5654.882
   },
   {
    "date": "2025-12-05",
    "sofr": 3.93,
-   "iorb": 3.9,
    "effr": 3.89,
+   "dgs10": 4.14,
+   "tp10": 0.5327,
+   "usd_broad": 120.6863,
+   "usdjpy": 155.3,
+   "iorb": 3.9,
    "spread_bp": 3.0,
    "on_rrp": 1.485,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 870.232,
+   "net_liq_est": 5664.064
   },
   {
    "date": "2025-12-08",
    "sofr": 3.95,
-   "iorb": 3.9,
    "effr": 3.89,
+   "dgs10": 4.17,
+   "tp10": 0.5518,
+   "usd_broad": 120.776,
+   "usdjpy": 155.89,
+   "iorb": 3.9,
    "spread_bp": 5.0,
    "on_rrp": 1.703,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 880.125,
+   "net_liq_est": 5653.953
   },
   {
    "date": "2025-12-09",
    "sofr": 3.93,
-   "iorb": 3.9,
    "effr": 3.89,
+   "dgs10": 4.18,
+   "tp10": 0.5632,
+   "usd_broad": 120.6832,
+   "usdjpy": 156.85,
+   "iorb": 3.9,
    "spread_bp": 3.0,
    "on_rrp": 3.211,
-   "srp": 0.107
+   "srp": 0.107,
+   "tga_dts": 837.306,
+   "net_liq_est": 5695.264
   },
   {
    "date": "2025-12-10",
    "sofr": 3.9,
-   "iorb": 3.9,
    "effr": 3.89,
+   "dgs10": 4.13,
+   "tp10": 0.555,
+   "usd_broad": 120.6752,
+   "usdjpy": 156.33,
+   "iorb": 3.9,
    "spread_bp": 0.0,
    "on_rrp": 5.045,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 805.827,
+   "net_liq_est": 5728.431
   },
   {
    "date": "2025-12-11",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.14,
+   "tp10": 0.5531,
+   "usd_broad": 119.98,
+   "usdjpy": 155.15,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 2.874,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 792.667,
+   "net_liq_est": 5743.762
   },
   {
    "date": "2025-12-12",
    "sofr": 3.67,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.19,
+   "tp10": 0.577,
+   "usd_broad": 120.1442,
+   "usdjpy": 155.81,
+   "iorb": 3.65,
    "spread_bp": 2.0,
    "on_rrp": 0.838,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 792.465,
+   "net_liq_est": 5746.0
   },
   {
    "date": "2025-12-15",
    "sofr": 3.75,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.18,
+   "tp10": 0.5784,
+   "usd_broad": 119.9561,
+   "usdjpy": 155.29,
+   "iorb": 3.65,
    "spread_bp": 10.0,
    "on_rrp": 2.601,
-   "srp": 16.801
+   "srp": 16.801,
+   "tga_dts": 912.994,
+   "net_liq_est": 5623.708
   },
   {
    "date": "2025-12-16",
    "sofr": 3.69,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.15,
+   "tp10": 0.566,
+   "usd_broad": 119.8902,
+   "usdjpy": 154.8,
+   "iorb": 3.65,
    "spread_bp": 4.0,
    "on_rrp": 1.554,
-   "srp": 4.0
+   "srp": 4.0,
+   "tga_dts": 887.18,
+   "net_liq_est": 5650.569
   },
   {
    "date": "2025-12-17",
    "sofr": 3.69,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.16,
+   "tp10": 0.5679,
+   "usd_broad": 120.155,
+   "usdjpy": 155.6,
+   "iorb": 3.65,
    "spread_bp": 4.0,
    "on_rrp": 10.361,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 861.417,
+   "net_liq_est": 5685.083
   },
   {
    "date": "2025-12-18",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.12,
+   "tp10": 0.5556,
+   "usd_broad": 120.0528,
+   "usdjpy": 155.53,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 11.708,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 842.422,
+   "net_liq_est": 5702.731
   },
   {
    "date": "2025-12-19",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.16,
+   "tp10": 0.5644,
+   "usd_broad": 120.1652,
+   "usdjpy": 157.43,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 3.047,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 839.799,
+   "net_liq_est": 5714.015
   },
   {
    "date": "2025-12-22",
    "sofr": 3.68,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.17,
+   "tp10": 0.5722,
+   "usd_broad": 119.9912,
+   "usdjpy": 156.93,
+   "iorb": 3.65,
    "spread_bp": 3.0,
    "on_rrp": 1.523,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 872.048,
+   "net_liq_est": 5683.29
   },
   {
    "date": "2025-12-23",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.18,
+   "tp10": 0.5774,
+   "usd_broad": 119.7057,
+   "usdjpy": 156.33,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 5.893,
-   "srp": 0.006
+   "srp": 0.006,
+   "tga_dts": 824.439,
+   "net_liq_est": 5726.529
   },
   {
    "date": "2025-12-24",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.15,
+   "tp10": 0.5685,
+   "usd_broad": 119.4372,
+   "usdjpy": 155.83,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 4.803,
-   "srp": 0.503
+   "srp": 0.503,
+   "tga_dts": 801.537,
+   "net_liq_est": 5774.891
   },
   {
    "date": "2025-12-26",
    "sofr": 3.76,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.14,
+   "tp10": 0.5603,
+   "usd_broad": 119.4723,
+   "usdjpy": 156.63,
+   "iorb": 3.65,
    "spread_bp": 11.0,
    "on_rrp": 20.339,
-   "srp": 17.251
+   "srp": 17.251,
+   "tga_dts": 833.784,
+   "net_liq_est": 5727.108
   },
   {
    "date": "2025-12-29",
    "sofr": 3.77,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.12,
+   "tp10": 0.5495,
+   "usd_broad": 119.5899,
+   "usdjpy": 156.1,
+   "iorb": 3.65,
    "spread_bp": 12.0,
    "on_rrp": 10.551,
-   "srp": 25.95
+   "srp": 25.95,
+   "tga_dts": 858.993,
+   "net_liq_est": 5711.687
   },
   {
    "date": "2025-12-30",
    "sofr": 3.71,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.14,
+   "tp10": 0.5517,
+   "usd_broad": 119.4939,
+   "usdjpy": 156.26,
+   "iorb": 3.65,
    "spread_bp": 6.0,
    "on_rrp": 12.605,
-   "srp": 3.0
+   "srp": 3.0,
+   "tga_dts": 826.406,
+   "net_liq_est": 5742.22
   },
   {
    "date": "2025-12-31",
    "sofr": 3.87,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.18,
+   "tp10": 0.571,
+   "usd_broad": 119.7456,
+   "usdjpy": 156.8,
+   "iorb": 3.65,
    "spread_bp": 22.0,
    "on_rrp": 105.993,
-   "srp": 74.6
+   "srp": 74.6,
+   "tga_dts": 872.853,
+   "net_liq_est": 5661.772
   },
   {
    "date": "2026-01-02",
    "sofr": 3.75,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.19,
+   "tp10": 0.5844,
+   "usd_broad": 119.6059,
+   "usdjpy": 156.72,
+   "iorb": 3.65,
    "spread_bp": 10.0,
    "on_rrp": 5.667,
-   "srp": 22.8
+   "srp": 22.8,
+   "tga_dts": 781.204,
+   "net_liq_est": 5853.747
   },
   {
    "date": "2026-01-05",
    "sofr": 3.7,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.17,
+   "tp10": 0.5787,
+   "usd_broad": 119.6192,
+   "usdjpy": 156.32,
+   "iorb": 3.65,
    "spread_bp": 5.0,
    "on_rrp": 6.485,
-   "srp": 0.02
+   "srp": 0.02,
+   "tga_dts": 801.062,
+   "net_liq_est": 5833.071
   },
   {
    "date": "2026-01-06",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.18,
+   "tp10": 0.5833,
+   "usd_broad": 119.7807,
+   "usdjpy": 156.7,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 2.582,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 771.936,
+   "net_liq_est": 5866.1
   },
   {
    "date": "2026-01-07",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.15,
+   "tp10": 0.5727,
+   "usd_broad": 119.8719,
+   "usdjpy": 156.73,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 4.582,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 783.571,
+   "net_liq_est": 5785.449
   },
   {
    "date": "2026-01-08",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.19,
+   "tp10": 0.5875,
+   "usd_broad": 120.0904,
+   "usdjpy": 156.9,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 3.083,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 773.709,
+   "net_liq_est": 5796.81
   },
   {
    "date": "2026-01-09",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.18,
+   "tp10": 0.591,
+   "usd_broad": 120.2215,
+   "usdjpy": 158.07,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 3.28,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 775.114,
+   "net_liq_est": 5795.208
   },
   {
    "date": "2026-01-12",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.19,
+   "tp10": 0.5926,
+   "usd_broad": 119.9958,
+   "usdjpy": 158.15,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 3.402,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 797.322,
+   "net_liq_est": 5772.878
   },
   {
    "date": "2026-01-13",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.18,
+   "tp10": 0.5855,
+   "usd_broad": 120.1401,
+   "usdjpy": 159.06,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 3.277,
-   "srp": 0.102
+   "srp": 0.102,
+   "tga_dts": 780.79,
+   "net_liq_est": 5789.535
   },
   {
    "date": "2026-01-14",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.15,
+   "tp10": 0.5703,
+   "usd_broad": 119.9537,
+   "usdjpy": 158.13,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 3.223,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 777.061,
+   "net_liq_est": 5801.416
   },
   {
    "date": "2026-01-15",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.17,
+   "tp10": 0.5804,
+   "usd_broad": 119.9951,
+   "usdjpy": 158.5,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 2.003,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 840.883,
+   "net_liq_est": 5738.814
   },
   {
    "date": "2026-01-16",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.24,
+   "tp10": 0.6042,
+   "usd_broad": 120.0838,
+   "usdjpy": 158.02,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 1.222,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 868.226,
+   "net_liq_est": 5712.252
   },
   {
    "date": "2026-01-20",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.3,
+   "tp10": 0.6315,
+   "usd_broad": 119.4455,
+   "usdjpy": 157.89,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 3.506,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 899.869,
+   "net_liq_est": 5678.325
   },
   {
    "date": "2026-01-21",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.26,
+   "tp10": 0.6263,
+   "usd_broad": 119.3431,
+   "usdjpy": 158.16,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 3.344,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 871.169,
+   "net_liq_est": 5710.067
   },
   {
    "date": "2026-01-22",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.26,
+   "tp10": 0.6276,
+   "usd_broad": 119.1962,
+   "usdjpy": 158.36,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 2.058,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 888.45,
+   "net_liq_est": 5694.072
   },
   {
    "date": "2026-01-23",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.24,
+   "tp10": 0.6224,
+   "usd_broad": 118.8976,
+   "usdjpy": 157.57,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.927,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 900.542,
+   "net_liq_est": 5683.111
   },
   {
    "date": "2026-01-26",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.22,
+   "tp10": 0.6133,
+   "usd_broad": 118.0525,
+   "usdjpy": 153.88,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 1.489,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 943.665,
+   "net_liq_est": 5639.426
   },
   {
    "date": "2026-01-27",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.24,
+   "tp10": 0.6155,
+   "usd_broad": 117.4523,
+   "usdjpy": 153.03,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 1.253,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 974.848,
+   "net_liq_est": 5608.479
   },
   {
    "date": "2026-01-28",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.26,
+   "tp10": 0.6251,
+   "usd_broad": 117.5117,
+   "usdjpy": 153.6,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 1.103,
-   "srp": 0.006
+   "srp": 0.006,
+   "tga_dts": 952.705,
+   "net_liq_est": 5633.76
   },
   {
    "date": "2026-01-29",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.24,
+   "tp10": 0.6158,
+   "usd_broad": 117.4396,
+   "usdjpy": 152.88,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 2.852,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 968.066,
+   "net_liq_est": 5616.65
   },
   {
    "date": "2026-01-30",
    "sofr": 3.68,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.26,
+   "tp10": 0.6148,
+   "usd_broad": 117.8996,
+   "usdjpy": 154.34,
+   "iorb": 3.65,
    "spread_bp": 3.0,
    "on_rrp": 9.629,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 893.245,
+   "net_liq_est": 5684.694
   },
   {
    "date": "2026-02-02",
    "sofr": 3.69,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.29,
+   "tp10": 0.6289,
+   "usd_broad": 118.3609,
+   "usdjpy": 155.5,
+   "iorb": 3.65,
    "spread_bp": 4.0,
    "on_rrp": 10.415,
-   "srp": 0.025
+   "srp": 0.025,
+   "tga_dts": 897.983,
+   "net_liq_est": 5679.17
   },
   {
    "date": "2026-02-03",
    "sofr": 3.69,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.28,
+   "tp10": 0.6313,
+   "usd_broad": 117.9764,
+   "usdjpy": 155.7,
+   "iorb": 3.65,
    "spread_bp": 4.0,
    "on_rrp": 1.785,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 907.892,
+   "net_liq_est": 5677.891
   },
   {
    "date": "2026-02-04",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.29,
+   "tp10": 0.635,
+   "usd_broad": 118.2602,
+   "usdjpy": 156.61,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 2.414,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 907.737,
+   "net_liq_est": 5695.758
   },
   {
    "date": "2026-02-05",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.21,
+   "tp10": 0.6022,
+   "usd_broad": 118.5034,
+   "usdjpy": 156.91,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 1.748,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 914.563,
+   "net_liq_est": 5689.598
   },
   {
    "date": "2026-02-06",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.22,
+   "tp10": 0.599,
+   "usd_broad": 118.2407,
+   "usdjpy": 157.1,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 3.111,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 905.282,
+   "net_liq_est": 5697.516
   },
   {
    "date": "2026-02-09",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.22,
+   "tp10": 0.5951,
+   "usd_broad": 117.6392,
+   "usdjpy": 156.08,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 1.306,
-   "srp": 0.021
+   "srp": 0.021,
+   "tga_dts": 917.568,
+   "net_liq_est": 5687.035
   },
   {
    "date": "2026-02-10",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.16,
+   "tp10": 0.5729,
+   "usd_broad": 117.5216,
+   "usdjpy": 154.28,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 1.447,
-   "srp": 0.1
+   "srp": 0.1,
+   "tga_dts": 948.634,
+   "net_liq_est": 5655.828
   },
   {
    "date": "2026-02-11",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.18,
+   "tp10": 0.5823,
+   "usd_broad": 117.4601,
+   "usdjpy": 152.93,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 1.048,
-   "srp": 0.008
+   "srp": 0.008,
+   "tga_dts": 910.533,
+   "net_liq_est": 5710.801
   },
   {
    "date": "2026-02-12",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.09,
+   "tp10": 0.5514,
+   "usd_broad": 117.5376,
+   "usdjpy": 152.64,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 2.844,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 920.999,
+   "net_liq_est": 5698.539
   },
   {
    "date": "2026-02-13",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.04,
+   "tp10": 0.5194,
+   "usd_broad": 117.5258,
+   "usdjpy": 152.77,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.377,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 913.645,
+   "net_liq_est": 5708.36
   },
   {
    "date": "2026-02-17",
    "sofr": 3.71,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.05,
+   "tp10": 0.5143,
+   "usd_broad": 117.7375,
+   "usdjpy": 153.57,
+   "iorb": 3.65,
    "spread_bp": 6.0,
    "on_rrp": 0.441,
-   "srp": 30.5
+   "srp": 30.5,
+   "tga_dts": 924.659,
+   "net_liq_est": 5697.282
   },
   {
    "date": "2026-02-18",
    "sofr": 3.73,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.09,
+   "tp10": 0.5238,
+   "usd_broad": 117.8426,
+   "usdjpy": 154.45,
+   "iorb": 3.65,
    "spread_bp": 8.0,
    "on_rrp": 0.856,
-   "srp": 0.004
+   "srp": 0.004,
+   "tga_dts": 888.854,
+   "net_liq_est": 5723.685
   },
   {
    "date": "2026-02-19",
    "sofr": 3.67,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.08,
+   "tp10": 0.5218,
+   "usd_broad": 118.2354,
+   "usdjpy": 154.96,
+   "iorb": 3.65,
    "spread_bp": 2.0,
    "on_rrp": 0.632,
-   "srp": 0.056
+   "srp": 0.056,
+   "tga_dts": 904.858,
+   "net_liq_est": 5707.905
   },
   {
    "date": "2026-02-20",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.08,
+   "tp10": 0.5228,
+   "usd_broad": 117.9917,
+   "usdjpy": 154.99,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.496,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 893.37,
+   "net_liq_est": 5719.529
   },
   {
    "date": "2026-02-23",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.03,
+   "tp10": 0.4986,
+   "usd_broad": 117.9395,
+   "usdjpy": 154.3,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.877,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 888.165,
+   "net_liq_est": 5724.353
   },
   {
    "date": "2026-02-24",
    "sofr": 3.67,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.04,
+   "tp10": 0.4971,
+   "usd_broad": 117.9463,
+   "usdjpy": 155.66,
+   "iorb": 3.65,
    "spread_bp": 2.0,
    "on_rrp": 0.917,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 901.173,
+   "net_liq_est": 5711.305
   },
   {
    "date": "2026-02-25",
    "sofr": 3.67,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.05,
+   "tp10": 0.5005,
+   "usd_broad": 117.769,
+   "usdjpy": 156.3,
+   "iorb": 3.65,
    "spread_bp": 2.0,
    "on_rrp": 1.159,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 838.975,
+   "net_liq_est": 5773.663
   },
   {
    "date": "2026-02-26",
    "sofr": 3.67,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.02,
+   "tp10": 0.4866,
+   "usd_broad": 117.9042,
+   "usdjpy": 156.13,
+   "iorb": 3.65,
    "spread_bp": 2.0,
    "on_rrp": 3.796,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 849.449,
+   "net_liq_est": 5760.552
   },
   {
    "date": "2026-02-27",
    "sofr": 3.68,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 3.97,
+   "tp10": 0.4627,
+   "usd_broad": 117.8223,
+   "usdjpy": 156.05,
+   "iorb": 3.65,
    "spread_bp": 3.0,
    "on_rrp": 16.318,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 798.943,
+   "net_liq_est": 5798.536
   },
   {
    "date": "2026-03-02",
    "sofr": 3.71,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.05,
+   "tp10": 0.4906,
+   "usd_broad": 118.667,
+   "usdjpy": 157.48,
+   "iorb": 3.65,
    "spread_bp": 6.0,
    "on_rrp": 0.627,
-   "srp": 9.0
+   "srp": 9.0,
+   "tga_dts": 871.377,
+   "net_liq_est": 5741.793
   },
   {
    "date": "2026-03-03",
    "sofr": 3.7,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.06,
+   "tp10": 0.5019,
+   "usd_broad": 119.4341,
+   "usdjpy": 157.69,
+   "iorb": 3.65,
    "spread_bp": 5.0,
    "on_rrp": 1.203,
-   "srp": 0.004
+   "srp": 0.004,
+   "tga_dts": 859.738,
+   "net_liq_est": 5752.856
   },
   {
    "date": "2026-03-04",
    "sofr": 3.67,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.09,
+   "tp10": 0.5168,
+   "usd_broad": 119.0705,
+   "usdjpy": 156.93,
+   "iorb": 3.65,
    "spread_bp": 2.0,
    "on_rrp": 0.877,
-   "srp": 0.006
+   "srp": 0.006,
+   "tga_dts": 846.979,
+   "net_liq_est": 5781.038
   },
   {
    "date": "2026-03-05",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.13,
+   "tp10": 0.5378,
+   "usd_broad": 119.5683,
+   "usdjpy": 157.58,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 2.793,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 840.85,
+   "net_liq_est": 5785.251
   },
   {
    "date": "2026-03-06",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.15,
+   "tp10": 0.5487,
+   "usd_broad": 119.491,
+   "usdjpy": 157.64,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 1.512,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 833.086,
+   "net_liq_est": 5794.296
   },
   {
    "date": "2026-03-09",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.12,
+   "tp10": 0.542,
+   "usd_broad": 119.5151,
+   "usdjpy": 158.08,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.332,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 858.548,
+   "net_liq_est": 5770.014
   },
   {
    "date": "2026-03-10",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.15,
+   "tp10": 0.5496,
+   "usd_broad": 118.7255,
+   "usdjpy": 157.6,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.278,
-   "srp": 0.104
+   "srp": 0.104,
+   "tga_dts": 862.841,
+   "net_liq_est": 5765.775
   },
   {
    "date": "2026-03-11",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.21,
+   "tp10": 0.5772,
+   "usd_broad": 119.2885,
+   "usdjpy": 158.83,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.552,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 805.806,
+   "net_liq_est": 5839.986
   },
   {
    "date": "2026-03-12",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.27,
+   "tp10": 0.6185,
+   "usd_broad": 119.8227,
+   "usdjpy": 159.21,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.137,
-   "srp": 0.006
+   "srp": 0.006,
+   "tga_dts": 809.284,
+   "net_liq_est": 5836.923
   },
   {
    "date": "2026-03-13",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.28,
+   "tp10": 0.6286,
+   "usd_broad": 120.5518,
+   "usdjpy": 159.54,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.427,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 806.335,
+   "net_liq_est": 5839.582
   },
   {
    "date": "2026-03-16",
    "sofr": 3.7,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.23,
+   "tp10": 0.6034,
+   "usd_broad": 120.097,
+   "usdjpy": 159.3,
+   "iorb": 3.65,
    "spread_bp": 5.0,
    "on_rrp": 0.582,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 937.577,
+   "net_liq_est": 5708.185
   },
   {
    "date": "2026-03-17",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.2,
+   "tp10": 0.5887,
+   "usd_broad": 119.8328,
+   "usdjpy": 159.03,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.797,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 929.668,
+   "net_liq_est": 5715.879
   },
   {
    "date": "2026-03-18",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.26,
+   "tp10": 0.6139,
+   "usd_broad": 119.9276,
+   "usdjpy": 159.48,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.698,
-   "srp": 0.006
+   "srp": 0.006,
+   "tga_dts": 875.833,
+   "net_liq_est": 5779.408
   },
   {
    "date": "2026-03-19",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.25,
+   "tp10": 0.621,
+   "usd_broad": 120.1802,
+   "usdjpy": 158.19,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.637,
-   "srp": 0.03
+   "srp": 0.03,
+   "tga_dts": 882.822,
+   "net_liq_est": 5772.48
   },
   {
    "date": "2026-03-20",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.39,
+   "tp10": 0.678,
+   "usd_broad": 120.2757,
+   "usdjpy": 159.26,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.822,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 870.864,
+   "net_liq_est": 5784.253
   },
   {
    "date": "2026-03-23",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.34,
+   "tp10": 0.6691,
+   "usd_broad": 119.9371,
+   "usdjpy": 158.7,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.857,
-   "srp": 0.02
+   "srp": 0.02,
+   "tga_dts": 909.509,
+   "net_liq_est": 5745.573
   },
   {
    "date": "2026-03-24",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.39,
+   "tp10": 0.6921,
+   "usd_broad": 120.1295,
+   "usdjpy": 158.9,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 1.123,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 876.206,
+   "net_liq_est": 5778.61
   },
   {
    "date": "2026-03-25",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.33,
+   "tp10": 0.6717,
+   "usd_broad": 120.1282,
+   "usdjpy": 159.2,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.777,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 837.412,
+   "net_liq_est": 5818.972
   },
   {
    "date": "2026-03-26",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.42,
+   "tp10": 0.714,
+   "usd_broad": 120.389,
+   "usdjpy": 159.65,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.885,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 823.031,
+   "net_liq_est": 5833.245
   },
   {
    "date": "2026-03-27",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.44,
+   "tp10": 0.7183,
+   "usd_broad": 120.8851,
+   "usdjpy": 160.16,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.992,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 848.655,
+   "net_liq_est": 5807.514
   },
   {
    "date": "2026-03-30",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.35,
+   "tp10": 0.6813,
+   "usd_broad": 121.2851,
+   "usdjpy": 159.49,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.752,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 868.478,
+   "net_liq_est": 5787.931
   },
   {
    "date": "2026-03-31",
    "sofr": 3.68,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.3,
+   "tp10": 0.654,
+   "usd_broad": 121.035,
+   "usdjpy": 159.08,
+   "iorb": 3.65,
    "spread_bp": 3.0,
    "on_rrp": 15.782,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 893.0,
+   "net_liq_est": 5748.379
   },
   {
    "date": "2026-04-01",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.33,
+   "tp10": 0.664,
+   "usd_broad": 120.1198,
+   "usdjpy": 158.63,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 2.107,
-   "srp": 0.75
+   "srp": 0.75,
+   "tga_dts": 803.553,
+   "net_liq_est": 5869.684
   },
   {
    "date": "2026-04-02",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.31,
+   "tp10": 0.6555,
+   "usd_broad": 120.503,
+   "usdjpy": 159.34,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.327,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 776.076,
+   "net_liq_est": 5898.941
+  },
+  {
+   "date": "2026-04-03",
+   "effr": 3.64,
+   "dgs10": 4.35,
+   "tp10": 0.672,
+   "usd_broad": 120.6565,
+   "usdjpy": 159.64,
+   "iorb": 3.65,
+   "tga_dts": 753.938
   },
   {
    "date": "2026-04-06",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.34,
+   "tp10": 0.6694,
+   "usd_broad": 120.4302,
+   "usdjpy": 159.71,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.227,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 775.433,
+   "net_liq_est": 5899.684
   },
   {
    "date": "2026-04-07",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.33,
+   "tp10": 0.661,
+   "usd_broad": 120.32,
+   "usdjpy": 159.9,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 15.345,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 728.227,
+   "net_liq_est": 5931.772
   },
   {
    "date": "2026-04-08",
    "sofr": 3.59,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.29,
+   "tp10": 0.6457,
+   "usd_broad": 119.0596,
+   "usdjpy": 158.39,
+   "iorb": 3.65,
    "spread_bp": -6.0,
    "on_rrp": 0.177,
-   "srp": 0.101
+   "srp": 0.101,
+   "tga_dts": 697.079,
+   "net_liq_est": 5996.615
   },
   {
    "date": "2026-04-09",
    "sofr": 3.57,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.29,
+   "tp10": 0.6421,
+   "usd_broad": 118.8998,
+   "usdjpy": 158.87,
+   "iorb": 3.65,
    "spread_bp": -8.0,
    "on_rrp": 0.402,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 686.969,
+   "net_liq_est": 6006.5
   },
   {
    "date": "2026-04-10",
    "sofr": 3.61,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.31,
+   "tp10": 0.6518,
+   "usd_broad": 118.8552,
+   "usdjpy": 159.22,
+   "iorb": 3.65,
    "spread_bp": -4.0,
    "on_rrp": 0.507,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 703.218,
+   "net_liq_est": 5990.146
   },
   {
    "date": "2026-04-13",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.3,
+   "tp10": 0.6432,
+   "usd_broad": 118.9916,
+   "usdjpy": 159.74,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.227,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 758.91,
+   "net_liq_est": 5934.734
   },
   {
    "date": "2026-04-14",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.26,
+   "tp10": 0.6215,
+   "usd_broad": 118.3581,
+   "usdjpy": 158.91,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.306,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 779.506,
+   "net_liq_est": 5914.059
   },
   {
    "date": "2026-04-15",
    "sofr": 3.72,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.29,
+   "tp10": 0.6264,
+   "usd_broad": 118.3623,
+   "usdjpy": 159.02,
+   "iorb": 3.65,
    "spread_bp": 7.0,
    "on_rrp": 0.223,
-   "srp": 10.463
+   "srp": 10.463,
+   "tga_dts": 924.435,
+   "net_liq_est": 5781.038
   },
   {
    "date": "2026-04-16",
    "sofr": 3.67,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.32,
+   "tp10": 0.6384,
+   "usd_broad": 118.3616,
+   "usdjpy": 159.07,
+   "iorb": 3.65,
    "spread_bp": 2.0,
    "on_rrp": 0.158,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 971.155,
+   "net_liq_est": 5734.383
   },
   {
    "date": "2026-04-17",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.26,
+   "tp10": 0.6158,
+   "usd_broad": 118.0795,
+   "usdjpy": 158.1,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.137,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 998.636,
+   "net_liq_est": 5706.923
   },
   {
    "date": "2026-04-20",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.26,
+   "tp10": 0.612,
+   "usd_broad": 118.2374,
+   "usdjpy": 158.66,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.503,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 1038.035,
+   "net_liq_est": 5667.158
   },
   {
    "date": "2026-04-21",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.3,
+   "tp10": 0.6311,
+   "usd_broad": 118.4331,
+   "usdjpy": 159.39,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.807,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 1029.51,
+   "net_liq_est": 5675.379
   },
   {
    "date": "2026-04-22",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.3,
+   "tp10": 0.6402,
+   "usd_broad": 118.6004,
+   "usdjpy": 159.49,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.538,
-   "srp": 0.004
+   "srp": 0.004,
+   "tga_dts": 1007.172,
+   "net_liq_est": 5699.709
   },
   {
    "date": "2026-04-23",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.34,
+   "tp10": 0.6596,
+   "usd_broad": 118.7155,
+   "usdjpy": 159.44,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.114,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 969.844,
+   "net_liq_est": 5737.461
   },
   {
    "date": "2026-04-24",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.31,
+   "tp10": 0.6481,
+   "usd_broad": 118.7294,
+   "usdjpy": 159.35,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.082,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 974.251,
+   "net_liq_est": 5733.086
   },
   {
    "date": "2026-04-27",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.35,
+   "tp10": 0.6603,
+   "usd_broad": 118.5458,
+   "usdjpy": 159.29,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.363,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 1002.382,
+   "net_liq_est": 5704.674
   },
   {
    "date": "2026-04-28",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.36,
+   "tp10": 0.6747,
+   "usd_broad": 118.7717,
+   "usdjpy": 159.53,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.643,
-   "srp": 0.006
+   "srp": 0.006,
+   "tga_dts": 990.422,
+   "net_liq_est": 5716.354
   },
   {
    "date": "2026-04-29",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.42,
+   "tp10": 0.7075,
+   "usd_broad": 119.0975,
+   "usdjpy": 160.23,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.747,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 988.102,
+   "net_liq_est": 5711.101
   },
   {
    "date": "2026-04-30",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.4,
+   "tp10": 0.7038,
+   "usd_broad": 118.671,
+   "usdjpy": 156.66,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 8.261,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 969.383,
+   "net_liq_est": 5722.306
   },
   {
    "date": "2026-05-01",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.39,
+   "tp10": 0.7036,
+   "usd_broad": 118.3926,
+   "usdjpy": 156.76,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.607,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 857.311,
+   "net_liq_est": 5842.032
   },
   {
    "date": "2026-05-04",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.45,
+   "tp10": 0.729,
+   "usd_broad": 118.8264,
+   "usdjpy": 157.21,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.618,
-   "srp": 0.02
+   "srp": 0.02,
+   "tga_dts": 879.968,
+   "net_liq_est": 5819.364
   },
   {
    "date": "2026-05-05",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.43,
+   "tp10": 0.7279,
+   "usd_broad": 118.6207,
+   "usdjpy": 157.68,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 1.122,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 860.287,
+   "net_liq_est": 5838.541
   },
   {
    "date": "2026-05-06",
    "sofr": 3.61,
-   "iorb": 3.65,
    "effr": 3.64,
+   "dgs10": 4.36,
+   "tp10": 0.6962,
+   "usd_broad": 118.0982,
+   "usdjpy": 156.44,
+   "iorb": 3.65,
    "spread_bp": -4.0,
    "on_rrp": 1.633,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 862.757,
+   "net_liq_est": 5845.115
   },
   {
    "date": "2026-05-07",
    "sofr": 3.6,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.41,
+   "tp10": 0.7086,
+   "usd_broad": 118.0116,
+   "usdjpy": 156.48,
+   "iorb": 3.65,
    "spread_bp": -5.0,
    "on_rrp": 0.773,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 846.562,
+   "net_liq_est": 5862.17
   },
   {
    "date": "2026-05-08",
    "sofr": 3.6,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.38,
+   "tp10": 0.6999,
+   "usd_broad": 118.0392,
+   "usdjpy": 156.64,
+   "iorb": 3.65,
    "spread_bp": -5.0,
    "on_rrp": 0.787,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 839.161,
+   "net_liq_est": 5869.557
   },
   {
    "date": "2026-05-11",
    "sofr": 3.6,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.42,
+   "tp10": 0.7173,
+   "usd_broad": 118.0562,
+   "usdjpy": 157.04,
+   "iorb": 3.65,
    "spread_bp": -5.0,
    "on_rrp": 1.133,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 854.589,
+   "net_liq_est": 5853.783
   },
   {
    "date": "2026-05-12",
    "sofr": 3.6,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.46,
+   "tp10": 0.7439,
+   "usd_broad": 118.5238,
+   "usdjpy": 157.71,
+   "iorb": 3.65,
    "spread_bp": -5.0,
    "on_rrp": 1.199,
-   "srp": 0.101
+   "srp": 0.101,
+   "tga_dts": 844.036,
+   "net_liq_est": 5864.27
   },
   {
    "date": "2026-05-13",
    "sofr": 3.59,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.46,
+   "tp10": 0.7488,
+   "usd_broad": 118.4737,
+   "usdjpy": 157.84,
+   "iorb": 3.65,
    "spread_bp": -6.0,
    "on_rrp": 3.719,
-   "srp": 0.004
+   "srp": 0.004,
+   "tga_dts": 807.42,
+   "net_liq_est": 5917.363
   },
   {
    "date": "2026-05-14",
    "sofr": 3.56,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.47,
+   "tp10": 0.7547,
+   "usd_broad": 118.6696,
+   "usdjpy": 158.08,
+   "iorb": 3.65,
    "spread_bp": -9.0,
    "on_rrp": 2.034,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 802.412,
+   "net_liq_est": 5924.056
   },
   {
    "date": "2026-05-15",
    "sofr": 3.55,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.59,
+   "tp10": 0.8117,
+   "usd_broad": 119.2825,
+   "usdjpy": 158.69,
+   "iorb": 3.65,
    "spread_bp": -10.0,
    "on_rrp": 0.647,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 758.819,
+   "net_liq_est": 5969.036
   },
   {
    "date": "2026-05-18",
    "sofr": 3.53,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.61,
+   "tp10": 0.8293,
+   "usd_broad": 119.0574,
+   "usdjpy": 158.83,
+   "iorb": 3.65,
    "spread_bp": -12.0,
    "on_rrp": 7.193,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 785.925,
+   "net_liq_est": 5935.384
   },
   {
    "date": "2026-05-19",
    "sofr": 3.51,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.67,
+   "tp10": 0.8621,
+   "usd_broad": 119.451,
+   "usdjpy": 159.11,
+   "iorb": 3.65,
    "spread_bp": -14.0,
    "on_rrp": 12.911,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 822.275,
+   "net_liq_est": 5893.316
   },
   {
    "date": "2026-05-20",
    "sofr": 3.5,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.57,
+   "tp10": 0.8299,
+   "usd_broad": 119.1624,
+   "usdjpy": 158.84,
+   "iorb": 3.65,
    "spread_bp": -15.0,
    "on_rrp": 24.867,
-   "srp": 0.007
+   "srp": 0.007,
+   "tga_dts": 781.979,
+   "net_liq_est": 5906.797
   },
   {
    "date": "2026-05-21",
    "sofr": 3.51,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.57,
+   "tp10": 0.8277,
+   "usd_broad": 119.369,
+   "usdjpy": 159.16,
+   "iorb": 3.65,
    "spread_bp": -14.0,
    "on_rrp": 3.281,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 785.882,
+   "net_liq_est": 5924.48
   },
   {
    "date": "2026-05-22",
    "sofr": 3.55,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.56,
+   "tp10": 0.8289,
+   "usd_broad": 119.2868,
+   "usdjpy": 159.2,
+   "iorb": 3.65,
    "spread_bp": -10.0,
    "on_rrp": 0.965,
-   "srp": 0.3
+   "srp": 0.3,
+   "tga_dts": 825.55,
+   "net_liq_est": 5887.128
   },
   {
    "date": "2026-05-26",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.5,
+   "tp10": 0.7941,
+   "usd_broad": 119.1696,
+   "usdjpy": 159.36,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 1.787,
-   "srp": 0.031
+   "srp": 0.031,
+   "tga_dts": 881.329,
+   "net_liq_est": 5830.527
   },
   {
    "date": "2026-05-27",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.48,
+   "tp10": 0.7786,
+   "usd_broad": 119.1829,
+   "usdjpy": 159.47,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 1.853,
-   "srp": 0.111
+   "srp": 0.111,
+   "tga_dts": 842.66,
+   "net_liq_est": 5859.87
   },
   {
    "date": "2026-05-28",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.45,
+   "tp10": 0.764,
+   "usd_broad": 119.0318,
+   "usdjpy": 159.29,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 1.163,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 849.71,
+   "net_liq_est": 5853.51
   },
   {
    "date": "2026-05-29",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.45,
+   "tp10": 0.7541,
+   "usd_broad": 118.8783,
+   "usdjpy": 159.23,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 11.677,
-   "srp": 0.005
+   "srp": 0.005,
+   "tga_dts": 903.881,
+   "net_liq_est": 5788.825
   },
   {
    "date": "2026-06-01",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.47,
+   "tp10": 0.7627,
+   "usd_broad": 119.1653,
+   "usdjpy": 159.66,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 1.302,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 856.842,
+   "net_liq_est": 5846.239
   },
   {
    "date": "2026-06-02",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.46,
+   "tp10": 0.7582,
+   "usd_broad": 119.0359,
+   "usdjpy": 159.86,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 2.502,
-   "srp": 0.012
+   "srp": 0.012,
+   "tga_dts": 866.075,
+   "net_liq_est": 5835.806
   },
   {
    "date": "2026-06-03",
    "sofr": 3.61,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.49,
+   "tp10": 0.7733,
+   "usd_broad": 119.3848,
+   "usdjpy": 159.97,
+   "iorb": 3.65,
    "spread_bp": -4.0,
    "on_rrp": 2.062,
-   "srp": 0.004
+   "srp": 0.004,
+   "tga_dts": 845.722,
+   "net_liq_est": 5863.711
   },
   {
    "date": "2026-06-04",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.47,
+   "tp10": 0.7654,
+   "usd_broad": 119.3615,
+   "usdjpy": 159.97,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 1.122,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 844.521,
+   "net_liq_est": 5865.852
   },
   {
    "date": "2026-06-05",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.55,
+   "tp10": 0.8019,
+   "usd_broad": 120.0831,
+   "usdjpy": 160.26,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.761,
-   "srp": 0.004
+   "srp": 0.004,
+   "tga_dts": 825.54,
+   "net_liq_est": 5885.194
   },
   {
    "date": "2026-06-08",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.56,
+   "tp10": 0.8081,
+   "usd_broad": 120.034,
+   "usdjpy": 160.12,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 1.832,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 844.229,
+   "net_liq_est": 5865.434
   },
   {
    "date": "2026-06-09",
    "sofr": 3.6,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.53,
+   "tp10": 0.7977,
+   "usd_broad": 119.9617,
+   "usdjpy": 160.23,
+   "iorb": 3.65,
    "spread_bp": -5.0,
    "on_rrp": 0.577,
-   "srp": 0.103
+   "srp": 0.103,
+   "tga_dts": 830.399,
+   "net_liq_est": 5880.519
   },
   {
    "date": "2026-06-10",
    "sofr": 3.59,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.55,
+   "tp10": 0.801,
+   "usd_broad": 119.9134,
+   "usdjpy": 160.47,
+   "iorb": 3.65,
    "spread_bp": -6.0,
    "on_rrp": 0.387,
-   "srp": 0.004
+   "srp": 0.004,
+   "tga_dts": 801.084,
+   "net_liq_est": 5923.926
   },
   {
    "date": "2026-06-11",
    "sofr": 3.6,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.45,
+   "tp10": 0.763,
+   "usd_broad": 120.1174,
+   "usdjpy": 160.51,
+   "iorb": 3.65,
    "spread_bp": -5.0,
    "on_rrp": 0.46,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 799.517,
+   "net_liq_est": 5925.42
   },
   {
    "date": "2026-06-12",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.48,
+   "tp10": 0.7671,
+   "usd_broad": 119.5073,
+   "usdjpy": 160.24,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.454,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 816.023,
+   "net_liq_est": 5908.92
   },
   {
    "date": "2026-06-15",
    "sofr": 3.69,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.47,
+   "tp10": 0.7574,
+   "usd_broad": 119.3158,
+   "usdjpy": 160.2,
+   "iorb": 3.65,
    "spread_bp": 4.0,
    "on_rrp": 0.581,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 979.791,
+   "net_liq_est": 5745.025
   },
   {
    "date": "2026-06-16",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.43,
+   "tp10": 0.7392,
+   "usd_broad": 119.256,
+   "usdjpy": 160.39,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 10.721,
-   "srp": 0.021
+   "srp": 0.021,
+   "tga_dts": 981.113,
+   "net_liq_est": 5733.563
   },
   {
    "date": "2026-06-17",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.49,
+   "tp10": 0.7666,
+   "usd_broad": 119.3871,
+   "usdjpy": 160.22,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 6.828,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 956.502,
+   "net_liq_est": 5773.094
   },
   {
    "date": "2026-06-18",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.46,
+   "tp10": 0.7519,
+   "usd_broad": 120.3958,
+   "usdjpy": 161.37,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.251,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 915.085,
+   "net_liq_est": 5821.088
   },
   {
    "date": "2026-06-22",
    "sofr": 3.61,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.51,
+   "tp10": 0.7647,
+   "usd_broad": 120.5463,
+   "usdjpy": 161.51,
+   "iorb": 3.65,
    "spread_bp": -4.0,
    "on_rrp": 3.925,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 942.815,
+   "net_liq_est": 5789.684
   },
   {
    "date": "2026-06-23",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.5,
+   "tp10": 0.7568,
+   "usd_broad": 121.0552,
+   "usdjpy": 161.55,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 6.484,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 925.876,
+   "net_liq_est": 5804.064
   },
   {
    "date": "2026-06-24",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.41,
+   "tp10": 0.7175,
+   "usd_broad": 121.412,
+   "usdjpy": 161.76,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 4.534,
-   "srp": 0.004
+   "srp": 0.004,
+   "tga_dts": 901.845,
+   "net_liq_est": 5829.266
   },
   {
    "date": "2026-06-25",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.4,
+   "tp10": 0.6991,
+   "usd_broad": 121.0559,
+   "usdjpy": 161.67,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 5.718,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 871.469,
+   "net_liq_est": 5858.458
   },
   {
    "date": "2026-06-26",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.38,
+   "tp10": 0.6849,
+   "usd_broad": 120.8866,
+   "usdjpy": 161.67,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 6.426,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 895.576,
+   "net_liq_est": 5833.643
   },
   {
    "date": "2026-06-29",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.38,
+   "tp10": 0.6782,
+   "usd_broad": 120.9525,
+   "usdjpy": 161.93,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 3.546,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 876.961,
+   "net_liq_est": 5855.138
   },
   {
    "date": "2026-06-30",
    "sofr": 3.68,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.44,
+   "tp10": 0.6967,
+   "usd_broad": 120.9248,
+   "usdjpy": 162.61,
+   "iorb": 3.65,
    "spread_bp": 3.0,
    "on_rrp": 26.9,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 919.145,
+   "net_liq_est": 5789.6
   },
   {
    "date": "2026-07-01",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.48,
+   "tp10": 0.7216,
+   "usd_broad": 121.1455,
+   "usdjpy": 162.41,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 1.001,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 807.359,
+   "net_liq_est": 5916.204
   },
   {
    "date": "2026-07-02",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.49,
+   "tp10": 0.7322,
+   "usd_broad": 120.6902,
+   "usdjpy": 160.9,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 2.175,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 770.587,
+   "net_liq_est": 5951.802
+  },
+  {
+   "date": "2026-07-03",
+   "effr": 3.63,
+   "iorb": 3.65,
+   "tga_dts": 776.843
   },
   {
    "date": "2026-07-06",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.48,
+   "tp10": 0.7261,
+   "usd_broad": 120.835,
+   "usdjpy": 162.28,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 2.719,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 783.107,
+   "net_liq_est": 5938.738
   },
   {
    "date": "2026-07-07",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.55,
+   "tp10": 0.7531,
+   "usd_broad": 120.8145,
+   "usdjpy": 161.91,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 4.484,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 784.964,
+   "net_liq_est": 5935.116
   },
   {
    "date": "2026-07-08",
    "sofr": 3.58,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.56,
+   "tp10": 0.771,
+   "usd_broad": 121.1307,
+   "usdjpy": 162.67,
+   "iorb": 3.65,
    "spread_bp": -7.0,
    "on_rrp": 3.347,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 749.244,
+   "net_liq_est": 5983.018
   },
   {
    "date": "2026-07-09",
    "sofr": 3.53,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.54,
+   "tp10": 0.7671,
+   "usd_broad": 120.753,
+   "usdjpy": 162.29,
+   "iorb": 3.65,
    "spread_bp": -12.0,
    "on_rrp": 5.772,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 744.637,
+   "net_liq_est": 5985.2
   },
   {
    "date": "2026-07-10",
    "sofr": 3.55,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.56,
+   "tp10": 0.7788,
+   "usd_broad": 120.5046,
+   "usdjpy": 161.31,
+   "iorb": 3.65,
    "spread_bp": -10.0,
    "on_rrp": 0.545,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 738.273,
+   "net_liq_est": 5996.791
   },
   {
    "date": "2026-07-13",
    "sofr": 3.6,
-   "iorb": 3.65,
    "effr": 3.62,
+   "dgs10": 4.62,
+   "tp10": 0.8008,
+   "usd_broad": 120.7413,
+   "usdjpy": 162.32,
+   "iorb": 3.65,
    "spread_bp": -5.0,
    "on_rrp": 0.795,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 750.282,
+   "net_liq_est": 5984.532
   },
   {
    "date": "2026-07-14",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.58,
+   "tp10": 0.7895,
+   "usd_broad": 120.4728,
+   "usdjpy": 162.14,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.278,
-   "srp": 0.101
+   "srp": 0.101,
+   "tga_dts": 787.814,
+   "net_liq_est": 5947.517
   },
   {
    "date": "2026-07-15",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.55,
+   "tp10": 0.7727,
+   "usd_broad": 120.3088,
+   "usdjpy": 162.13,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.151,
-   "srp": 0.102
+   "srp": 0.102,
+   "tga_dts": 795.976,
+   "net_liq_est": 5946.901
   },
   {
    "date": "2026-07-16",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.57,
+   "tp10": 0.7801,
+   "usd_broad": 120.331,
+   "usdjpy": 162.42,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.125,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 822.51,
+   "net_liq_est": 5920.393
   },
   {
    "date": "2026-07-17",
    "sofr": 3.59,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.55,
+   "tp10": 0.7787,
+   "usd_broad": 120.5315,
+   "usdjpy": 162.43,
+   "iorb": 3.65,
    "spread_bp": -6.0,
    "on_rrp": 0.1,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 815.418,
+   "net_liq_est": 5927.51
   },
   {
    "date": "2026-07-20",
    "sofr": 3.57,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.6,
+   "tp10": 0.7931,
+   "usd_broad": 120.5401,
+   "usdjpy": 162.59,
+   "iorb": 3.65,
    "spread_bp": -8.0,
    "on_rrp": 0.03,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 828.197,
+   "net_liq_est": 5914.801
   },
   {
    "date": "2026-07-21",
    "sofr": 3.61,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.63,
+   "tp10": 0.812,
+   "usd_broad": 120.5779,
+   "usdjpy": 163.01,
+   "iorb": 3.65,
    "spread_bp": -4.0,
    "on_rrp": 0.275,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 874.98,
+   "net_liq_est": 5867.773
   },
   {
    "date": "2026-07-22",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.67,
+   "tp10": 0.831,
+   "usd_broad": 120.5736,
+   "usdjpy": 163.08,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.376,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 835.417,
+   "net_liq_est": 5911.585
   },
   {
    "date": "2026-07-23",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.71,
+   "tp10": 0.8488,
+   "usd_broad": 120.9075,
+   "usdjpy": 163.8,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.904,
-   "srp": 0.007
+   "srp": 0.007,
+   "tga_dts": 877.201,
+   "net_liq_est": 5869.273
   },
   {
    "date": "2026-07-24",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.69,
+   "tp10": 0.8384,
+   "usd_broad": 120.7105,
+   "usdjpy": 163.71,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.675,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 886.3,
+   "net_liq_est": 5860.403
   },
   {
    "date": "2026-07-27",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.65,
+   "tp10": 0.8208,
+   "usd_broad": 120.7739,
+   "usdjpy": 163.71,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 1.38,
-   "srp": 0.02
+   "srp": 0.02,
+   "tga_dts": 902.751,
+   "net_liq_est": 5843.247
   },
   {
    "date": "2026-07-28",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.61,
+   "tp10": 0.7998,
+   "usd_broad": 120.6247,
+   "usdjpy": 163.65,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 1.126,
-   "srp": 0.009
+   "srp": 0.009,
+   "tga_dts": 966.136,
+   "net_liq_est": 5780.116
   },
   {
    "date": "2026-07-29",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.67,
+   "tp10": 0.8181,
+   "usd_broad": 120.7892,
+   "usdjpy": 163.86,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 2.576,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 970.442,
+   "net_liq_est": 5765.172
   },
   {
    "date": "2026-07-30",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.68,
+   "tp10": 0.833,
+   "usd_broad": 119.6753,
+   "usdjpy": 159.47,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 1.076,
-   "srp": 0.008
+   "srp": 0.008,
+   "tga_dts": 997.946,
+   "net_liq_est": 5739.168
   },
   {
    "date": "2026-07-31",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.75,
+   "tp10": 0.8681,
+   "usd_broad": 119.7034,
+   "usdjpy": 159.16,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 2.151,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 876.566,
+   "net_liq_est": 5859.473
   },
   {
    "date": "2026-08-03",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.7,
+   "tp10": 0.8531,
+   "usd_broad": 119.6951,
+   "usdjpy": 156.96,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 2.127,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 870.083,
+   "net_liq_est": 5865.98
   },
   {
    "date": "2026-08-04",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.63,
+   "tp10": 0.8216,
+   "usd_broad": 119.5977,
+   "usdjpy": 157.44,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 2.251,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 924.219,
+   "net_liq_est": 5811.72
   },
   {
    "date": "2026-08-05",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.63,
+   "tp10": 0.813,
+   "usd_broad": 119.3881,
+   "usdjpy": 157.63,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 1.65,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 929.325,
+   "net_liq_est": 5817.592
   },
   {
    "date": "2026-08-06",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.69,
+   "tp10": 0.8361,
+   "usd_broad": 119.5113,
+   "usdjpy": 158.45,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 1.429,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 961.726,
+   "net_liq_est": 5785.412
   },
   {
    "date": "2026-08-07",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.65,
+   "tp10": 0.8257,
+   "usd_broad": 119.0649,
+   "usdjpy": 157.54,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 1.45,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 954.113,
+   "net_liq_est": 5793.004
   },
   {
    "date": "2026-08-10",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.72,
+   "tp10": 0.8488,
+   "usd_broad": 119.1187,
+   "usdjpy": 158.9,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.975,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 966.851,
+   "net_liq_est": 5780.741
   },
   {
    "date": "2026-08-11",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.7,
+   "tp10": 0.8479,
+   "usd_broad": 119.179,
+   "usdjpy": 159.25,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 1.25,
-   "srp": 0.1
+   "srp": 0.1,
+   "tga_dts": 997.33,
+   "net_liq_est": 5749.987
   },
   {
    "date": "2026-08-12",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.68,
+   "tp10": 0.8438,
+   "usd_broad": 119.1179,
+   "usdjpy": 159.23,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.725,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 959.405,
+   "net_liq_est": 5799.825
   },
   {
    "date": "2026-08-13",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.63,
+   "tp10": 0.8233,
+   "usd_broad": 119.1848,
+   "usdjpy": 159.35,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.45,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 966.587,
+   "net_liq_est": 5792.918
   },
   {
    "date": "2026-08-14",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.68,
+   "tp10": 0.8393,
+   "usd_broad": 118.9028,
+   "usdjpy": 159.21,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.25,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 959.184,
+   "net_liq_est": 5800.521
   },
   {
    "date": "2026-08-17",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.72,
+   "tp10": 0.8536,
+   "usd_broad": 118.814,
+   "usdjpy": 159.34,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.255,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 932.785,
+   "net_liq_est": 5826.915
   },
   {
    "date": "2026-08-18",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.71,
+   "tp10": 0.8549,
+   "usd_broad": 118.9831,
+   "usdjpy": 159.58,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.155,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 961.952,
+   "net_liq_est": 5797.848
   },
   {
    "date": "2026-08-19",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.65,
+   "tp10": 0.8378,
+   "usd_broad": 118.3328,
+   "usdjpy": 158.45,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 0.317,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 936.406,
+   "net_liq_est": 5808.976
   },
   {
    "date": "2026-08-20",
    "sofr": 3.63,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.69,
+   "tp10": 0.8478,
+   "usd_broad": 118.2548,
+   "usdjpy": 158.85,
+   "iorb": 3.65,
    "spread_bp": -2.0,
    "on_rrp": 0.225,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 935.077,
+   "net_liq_est": 5810.397
   },
   {
    "date": "2026-08-21",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.74,
+   "tp10": 0.8682,
+   "usd_broad": 118.0628,
+   "usdjpy": 158.91,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.2,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 933.218,
+   "net_liq_est": 5812.281
   },
   {
    "date": "2026-08-24",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.7,
+   "tp10": 0.8631,
+   "usd_broad": 118.3195,
+   "usdjpy": 159.17,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.38,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 966.849,
+   "net_liq_est": 5778.47
   },
   {
    "date": "2026-08-25",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.64,
+   "tp10": 0.8347,
+   "usd_broad": 118.2283,
+   "usdjpy": 159.21,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.405,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 994.137,
+   "net_liq_est": 5751.157
   },
   {
    "date": "2026-08-26",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.66,
+   "tp10": 0.8394,
+   "usd_broad": 118.4461,
+   "usdjpy": 159.36,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.702,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 959.435,
+   "net_liq_est": 5770.775
   },
   {
    "date": "2026-08-27",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.67,
+   "tp10": 0.8472,
+   "usd_broad": 118.3583,
+   "usdjpy": 159.26,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.456,
-   "srp": 0.101
+   "srp": 0.101,
+   "tga_dts": 950.804,
+   "net_liq_est": 5779.652
   },
   {
    "date": "2026-08-28",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.73,
+   "tp10": 0.8756,
+   "usd_broad": 118.7479,
+   "usdjpy": 159.97,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.175,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 971.343,
+   "net_liq_est": 5759.394
   },
   {
    "date": "2026-08-31",
    "sofr": 3.68,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.75,
+   "tp10": 0.8803,
+   "usd_broad": 118.5679,
+   "usdjpy": 159.74,
+   "iorb": 3.65,
    "spread_bp": 3.0,
    "on_rrp": 6.726,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 1023.554,
+   "net_liq_est": 5700.632
   },
   {
    "date": "2026-09-01",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.79,
+   "tp10": 0.8997,
+   "usd_broad": 118.6568,
+   "usdjpy": 160.03,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.725,
-   "srp": 0.011
+   "srp": 0.011,
+   "tga_dts": 942.793,
+   "net_liq_est": 5787.394
   },
   {
    "date": "2026-09-02",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.79,
+   "tp10": 0.8992,
+   "usd_broad": 118.5296,
+   "usdjpy": 158.79,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.525,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 944.364,
+   "net_liq_est": 5792.315
   },
   {
    "date": "2026-09-03",
    "sofr": 3.66,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.77,
+   "tp10": 0.8812,
+   "usd_broad": 118.127,
+   "usdjpy": 155.39,
+   "iorb": 3.65,
    "spread_bp": 1.0,
    "on_rrp": 0.702,
-   "srp": 0.033
+   "srp": 0.033,
+   "tga_dts": 903.928,
+   "net_liq_est": 5832.574
   },
   {
    "date": "2026-09-04",
    "sofr": 3.65,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.78,
+   "tp10": 0.8892,
+   "usd_broad": 118.0732,
+   "usdjpy": 156.11,
+   "iorb": 3.65,
    "spread_bp": 0.0,
    "on_rrp": 0.675,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 888.923,
+   "net_liq_est": 5847.606
   },
   {
    "date": "2026-09-08",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.8,
+   "tp10": 0.8919,
+   "usd_broad": 117.9127,
+   "usdjpy": 154.24,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.626,
-   "srp": 0.021
+   "srp": 0.021,
+   "tga_dts": 880.019,
+   "net_liq_est": 5856.559
   },
   {
    "date": "2026-09-09",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.83,
+   "tp10": 0.9002,
+   "usd_broad": 117.8834,
+   "usdjpy": 153.5,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.432,
-   "srp": 0.005
+   "srp": 0.005,
+   "tga_dts": 843.705,
+   "net_liq_est": 5896.482
   },
   {
    "date": "2026-09-10",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.95,
+   "tp10": 0.9481,
+   "usd_broad": 118.0787,
+   "usdjpy": 154.06,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 4.736,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 818.11,
+   "net_liq_est": 5917.773
   },
   {
    "date": "2026-09-11",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.96,
+   "tp10": 0.961,
+   "usd_broad": 118.2126,
+   "usdjpy": 153.71,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 5.255,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 822.2,
+   "net_liq_est": 5913.164
   },
   {
    "date": "2026-09-14",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 4.97,
+   "tp10": 0.959,
+   "usd_broad": 118.6923,
+   "usdjpy": 154.42,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 1.42,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 871.224,
+   "net_liq_est": 5867.975
   },
   {
    "date": "2026-09-15",
    "sofr": 3.64,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 5.0,
+   "tp10": 0.9641,
+   "usd_broad": 118.8822,
+   "usdjpy": 155.11,
+   "iorb": 3.65,
    "spread_bp": -1.0,
    "on_rrp": 0.7,
-   "srp": 0.102
+   "srp": 0.102,
+   "tga_dts": 991.557,
+   "net_liq_est": 5748.362
   },
   {
    "date": "2026-09-16",
    "sofr": 3.62,
-   "iorb": 3.65,
    "effr": 3.63,
+   "dgs10": 5.01,
+   "tp10": 0.9719,
+   "usd_broad": 118.9206,
+   "usdjpy": 155.08,
+   "iorb": 3.65,
    "spread_bp": -3.0,
    "on_rrp": 5.375,
-   "srp": 0.254
+   "srp": 0.254,
+   "tga_dts": 991.708,
+   "net_liq_est": 5749.465
   },
   {
    "date": "2026-09-17",
    "sofr": 3.85,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.94,
+   "tp10": 0.9396,
+   "usd_broad": 119.3489,
+   "usdjpy": 155.85,
+   "iorb": 3.9,
    "spread_bp": -5.0,
    "on_rrp": 0.276,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 972.675,
+   "net_liq_est": 5773.597
   },
   {
    "date": "2026-09-18",
    "sofr": 3.85,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.01,
+   "tp10": 0.9595,
+   "usd_broad": 119.5133,
+   "usdjpy": 156.87,
+   "iorb": 3.9,
    "spread_bp": -5.0,
    "on_rrp": 0.576,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 985.932,
+   "net_liq_est": 5760.04
   },
   {
    "date": "2026-09-21",
    "sofr": 3.85,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.96,
+   "tp10": 0.9416,
+   "usd_broad": 119.4014,
+   "usdjpy": 157.46,
+   "iorb": 3.9,
    "spread_bp": -5.0,
    "on_rrp": 0.582,
-   "srp": 0.002
+   "srp": 0.002,
+   "tga_dts": 1004.391,
+   "net_liq_est": 5741.575
   },
   {
    "date": "2026-09-22",
    "sofr": 3.87,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.96,
+   "tp10": 0.9344,
+   "usd_broad": 119.5933,
+   "usdjpy": 157.55,
+   "iorb": 3.9,
    "spread_bp": -3.0,
    "on_rrp": 0.453,
-   "srp": 0.003
+   "srp": 0.003,
+   "tga_dts": 957.409,
+   "net_liq_est": 5788.686
   },
   {
    "date": "2026-09-23",
    "sofr": 3.87,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.11,
+   "tp10": 0.9932,
+   "usd_broad": 120.1169,
+   "usdjpy": 158.3,
+   "iorb": 3.9,
    "spread_bp": -3.0,
    "on_rrp": 0.461,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 947.317,
+   "net_liq_est": 5799.926
   },
   {
    "date": "2026-09-24",
    "sofr": 3.88,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.18,
+   "tp10": 1.0259,
+   "usd_broad": 120.5521,
+   "usdjpy": 158.92,
+   "iorb": 3.9,
    "spread_bp": -2.0,
    "on_rrp": 0.63,
-   "srp": 0.001
+   "srp": 0.001,
+   "tga_dts": 924.627,
+   "net_liq_est": 5822.447
   },
   {
    "date": "2026-09-25",
    "sofr": 3.9,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.17,
+   "tp10": 1.0209,
+   "usd_broad": 120.33,
+   "usdjpy": 157.18,
+   "iorb": 3.9,
    "spread_bp": 0.0,
    "on_rrp": 0.576,
-   "srp": 0.0
+   "srp": 0.0,
+   "tga_dts": 945.29,
+   "net_liq_est": 5801.838
   },
   {
    "date": "2026-09-28",
    "sofr": 3.9,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.24,
+   "tp10": 1.0468,
+   "usd_broad": 120.6958,
+   "usdjpy": 157.44,
+   "iorb": 3.9,
    "spread_bp": 0.0,
    "on_rrp": 0.851,
    "srp": 0.001,
-   "tga_dts": 959.572
+   "tga_dts": 959.572,
+   "net_liq_est": 5787.281
   },
   {
    "date": "2026-09-29",
    "sofr": 3.88,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.26,
+   "tp10": 1.058,
+   "usd_broad": 121.0296,
+   "usdjpy": 157.5,
+   "iorb": 3.9,
    "spread_bp": -2.0,
    "on_rrp": 11.446,
    "srp": 0.004,
-   "tga_dts": 936.6
+   "tga_dts": 936.6,
+   "net_liq_est": 5799.658
   },
   {
    "date": "2026-09-30",
    "sofr": 3.9,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.29,
+   "tp10": 1.0773,
+   "usd_broad": 120.9693,
+   "usdjpy": 157.25,
+   "iorb": 3.9,
    "spread_bp": 0.0,
    "on_rrp": 11.539,
    "srp": 1.2,
-   "tga_dts": 984.046
+   "tga_dts": 984.046,
+   "net_liq_est": 5747.446
   },
   {
    "date": "2026-10-01",
    "sofr": 3.87,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.24,
+   "tp10": 1.065,
+   "usd_broad": 121.7882,
+   "usdjpy": 157.63,
+   "iorb": 3.9,
    "spread_bp": -3.0,
    "on_rrp": 0.35,
    "srp": 0.0,
-   "tga_dts": 893.699
+   "tga_dts": 893.699,
+   "net_liq_est": 5848.982
   },
   {
    "date": "2026-10-02",
    "sofr": 3.88,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.28,
+   "tp10": 1.0847,
+   "usd_broad": 121.3848,
+   "usdjpy": 157.81,
+   "iorb": 3.9,
    "spread_bp": -2.0,
    "on_rrp": 1.501,
    "srp": 0.0,
-   "tga_dts": 871.181
+   "tga_dts": 871.181,
+   "net_liq_est": 5870.349
   },
   {
    "date": "2026-10-05",
    "sofr": 3.89,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.31,
+   "tp10": 1.0965,
+   "usd_broad": 121.2708,
+   "usdjpy": 157.97,
+   "iorb": 3.9,
    "spread_bp": -1.0,
    "on_rrp": 1.004,
    "srp": 0.002,
-   "tga_dts": 883.335
+   "tga_dts": 883.335,
+   "net_liq_est": 5858.692
   },
   {
    "date": "2026-10-06",
    "sofr": 3.9,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.27,
+   "tp10": 1.0844,
+   "usd_broad": 120.8976,
+   "usdjpy": 158.12,
+   "iorb": 3.9,
    "spread_bp": 0.0,
    "on_rrp": 0.414,
    "srp": 0.0,
-   "tga_dts": 885.414
+   "tga_dts": 885.414,
+   "net_liq_est": 5857.203
   },
   {
    "date": "2026-10-07",
    "sofr": 3.88,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.28,
+   "tp10": 1.0863,
+   "usd_broad": 121.2558,
+   "usdjpy": 158.11,
+   "iorb": 3.9,
    "spread_bp": -2.0,
    "on_rrp": 2.338,
    "srp": 0.002,
-   "tga_dts": 885.783
+   "tga_dts": 885.783,
+   "net_liq_est": 5859.439
   },
   {
    "date": "2026-10-08",
    "sofr": 3.87,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.22,
+   "tp10": 1.0694,
+   "usd_broad": 121.4469,
+   "usdjpy": 158.33,
+   "iorb": 3.9,
    "spread_bp": -3.0,
    "on_rrp": 0.335,
    "srp": 0.003,
-   "tga_dts": 887.469
+   "tga_dts": 887.469,
+   "net_liq_est": 5859.756
   },
   {
    "date": "2026-10-09",
    "sofr": 3.87,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.24,
+   "tp10": 1.0729,
+   "usd_broad": 121.6023,
+   "usdjpy": 158.34,
+   "iorb": 3.9,
    "spread_bp": -3.0,
    "on_rrp": 0.3,
    "srp": 0.001,
-   "tga_dts": 872.526
+   "tga_dts": 872.526,
+   "net_liq_est": 5874.734
   },
   {
    "date": "2026-10-13",
    "sofr": 3.89,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.21,
+   "tp10": 1.0589,
+   "usd_broad": 121.4433,
+   "usdjpy": 158.36,
+   "iorb": 3.9,
    "spread_bp": -1.0,
    "on_rrp": 0.275,
    "srp": 0.0,
-   "tga_dts": 920.214
+   "tga_dts": 920.214,
+   "net_liq_est": 5827.071
   },
   {
    "date": "2026-10-14",
    "sofr": 3.88,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.19,
+   "tp10": 1.0459,
+   "usd_broad": 122.0037,
+   "usdjpy": 158.84,
+   "iorb": 3.9,
    "spread_bp": -2.0,
    "on_rrp": 0.201,
    "srp": 0.001,
-   "tga_dts": 885.823
+   "tga_dts": 885.823,
+   "net_liq_est": 5869.615
   },
   {
    "date": "2026-10-15",
    "sofr": 3.89,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.1,
+   "tp10": 1.0039,
+   "usd_broad": 121.5693,
+   "usdjpy": 158.18,
+   "iorb": 3.9,
    "spread_bp": -1.0,
    "on_rrp": 1.201,
    "srp": 0.111,
-   "tga_dts": 934.69
+   "tga_dts": 934.69,
+   "net_liq_est": 5819.748
   },
   {
    "date": "2026-10-16",
    "sofr": 3.88,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.09,
+   "tp10": 0.9857,
+   "usd_broad": 121.4048,
+   "usdjpy": 158.0,
+   "iorb": 3.9,
    "spread_bp": -2.0,
    "on_rrp": 0.1,
    "srp": 0.0,
-   "tga_dts": 948.492
+   "tga_dts": 948.492,
+   "net_liq_est": 5807.047
   },
   {
    "date": "2026-10-19",
    "sofr": 3.87,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.15,
+   "tp10": 1.0007,
+   "usd_broad": 121.3248,
+   "usdjpy": 158.49,
+   "iorb": 3.9,
    "spread_bp": -3.0,
    "on_rrp": 0.33,
    "srp": 0.011,
-   "tga_dts": 965.045
+   "tga_dts": 965.045,
+   "net_liq_est": 5790.264
   },
   {
    "date": "2026-10-20",
    "sofr": 3.88,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.12,
+   "tp10": 0.9964,
+   "usd_broad": 121.116,
+   "usdjpy": 158.2,
+   "iorb": 3.9,
    "spread_bp": -2.0,
    "on_rrp": 0.227,
    "srp": 0.0,
-   "tga_dts": 973.653
+   "tga_dts": 973.653,
+   "net_liq_est": 5781.759
   },
   {
    "date": "2026-10-21",
    "sofr": 3.88,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.13,
+   "tp10": 0.9993,
+   "usd_broad": 121.3422,
+   "usdjpy": 158.13,
+   "iorb": 3.9,
    "spread_bp": -2.0,
    "on_rrp": 0.237,
    "srp": 0.0,
-   "tga_dts": 945.153
+   "tga_dts": 945.153,
+   "net_liq_est": 5808.214
   },
   {
    "date": "2026-10-22",
    "sofr": 3.9,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.96,
+   "tp10": 0.9354,
+   "usd_broad": 121.3531,
+   "usdjpy": 157.11,
+   "iorb": 3.9,
    "spread_bp": 0.0,
    "on_rrp": 0.351,
    "srp": 0.001,
-   "tga_dts": 961.759
+   "tga_dts": 961.759,
+   "net_liq_est": 5791.494
   },
   {
    "date": "2026-10-23",
    "sofr": 3.92,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.0,
+   "tp10": 0.936,
+   "usd_broad": 121.3202,
+   "usdjpy": 156.87,
+   "iorb": 3.9,
    "spread_bp": 2.0,
    "on_rrp": 0.2,
    "srp": 0.0,
-   "tga_dts": 982.489
+   "tga_dts": 982.489,
+   "net_liq_est": 5770.915
   },
   {
    "date": "2026-10-26",
    "sofr": 3.93,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.0,
+   "tp10": 0.9375,
+   "usd_broad": 121.6042,
+   "usdjpy": 157.58,
+   "iorb": 3.9,
    "spread_bp": 3.0,
    "on_rrp": 0.2,
    "srp": 0.005,
-   "tga_dts": 1020.7
+   "tga_dts": 1020.7,
+   "net_liq_est": 5732.704
   },
   {
    "date": "2026-10-27",
    "sofr": 3.95,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.99,
+   "tp10": 0.9346,
+   "usd_broad": 121.6622,
+   "usdjpy": 157.86,
+   "iorb": 3.9,
    "spread_bp": 5.0,
    "on_rrp": 0.226,
    "srp": 0.004,
-   "tga_dts": 1052.53
+   "tga_dts": 1052.53,
+   "net_liq_est": 5700.848
   },
   {
    "date": "2026-10-28",
    "sofr": 3.94,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.05,
+   "tp10": 0.9524,
+   "usd_broad": 121.8491,
+   "usdjpy": 158.24,
+   "iorb": 3.9,
    "spread_bp": 4.0,
    "on_rrp": 0.176,
    "srp": 0.006,
-   "tga_dts": 1015.632
+   "tga_dts": 1015.632,
+   "net_liq_est": 5729.827
   },
   {
    "date": "2026-10-29",
    "sofr": 3.94,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.98,
+   "tp10": 0.932,
+   "usd_broad": 121.7361,
+   "usdjpy": 157.83,
+   "iorb": 3.9,
    "spread_bp": 4.0,
    "on_rrp": 0.353,
    "srp": 0.031,
-   "tga_dts": 1040.236
+   "tga_dts": 1040.236,
+   "net_liq_est": 5705.046
   },
   {
    "date": "2026-10-30",
    "sofr": 3.95,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.94,
+   "tp10": 0.9089,
+   "usd_broad": 121.6656,
+   "usdjpy": 157.47,
+   "iorb": 3.9,
    "spread_bp": 5.0,
    "on_rrp": 4.375,
    "srp": 0.0,
-   "tga_dts": 951.593
+   "tga_dts": 951.593,
+   "net_liq_est": 5789.667
   },
   {
    "date": "2026-11-02",
    "sofr": 3.95,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.91,
+   "tp10": 0.9088,
+   "usd_broad": 121.3702,
+   "usdjpy": 157.81,
+   "iorb": 3.9,
    "spread_bp": 5.0,
    "on_rrp": 5.087,
    "srp": 0.002,
-   "tga_dts": 930.757
+   "tga_dts": 930.757,
+   "net_liq_est": 5809.791
   },
   {
    "date": "2026-11-03",
    "sofr": 3.97,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.95,
+   "tp10": 0.9084,
+   "usd_broad": 121.8084,
+   "usdjpy": 158.5,
+   "iorb": 3.9,
    "spread_bp": 7.0,
    "on_rrp": 0.427,
    "srp": 0.005,
-   "tga_dts": 938.208
+   "tga_dts": 938.208,
+   "net_liq_est": 5807.0
   },
   {
    "date": "2026-11-04",
    "sofr": 3.94,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.9,
+   "tp10": 0.8988,
+   "usd_broad": 121.3983,
+   "usdjpy": 158.44,
+   "iorb": 3.9,
    "spread_bp": 4.0,
    "on_rrp": 0.225,
    "srp": 0.0,
-   "tga_dts": 936.248
+   "tga_dts": 936.248,
+   "net_liq_est": 5811.672
   },
   {
    "date": "2026-11-05",
    "sofr": 3.92,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.84,
+   "tp10": 0.8693,
+   "usd_broad": 121.5061,
+   "usdjpy": 157.76,
+   "iorb": 3.9,
    "spread_bp": 2.0,
    "on_rrp": 0.125,
    "srp": 0.0,
-   "tga_dts": 922.752
+   "tga_dts": 922.752,
+   "net_liq_est": 5825.268
   },
   {
    "date": "2026-11-06",
    "sofr": 3.89,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.86,
+   "tp10": 0.8738,
+   "usd_broad": 121.8803,
+   "usdjpy": 158.23,
+   "iorb": 3.9,
    "spread_bp": -1.0,
    "on_rrp": 0.15,
    "srp": 0.0,
-   "tga_dts": 910.313
+   "tga_dts": 910.313,
+   "net_liq_est": 5837.682
   },
   {
    "date": "2026-11-09",
    "sofr": 3.88,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.88,
+   "tp10": 0.8854,
+   "usd_broad": 121.6623,
+   "usdjpy": 157.99,
+   "iorb": 3.9,
    "spread_bp": -2.0,
    "on_rrp": 0.252,
    "srp": 0.005,
-   "tga_dts": 922.633
+   "tga_dts": 922.633,
+   "net_liq_est": 5825.26
   },
   {
    "date": "2026-11-10",
    "sofr": 3.89,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.98,
+   "tp10": 0.9177,
+   "usd_broad": 122.1143,
+   "usdjpy": 158.76,
+   "iorb": 3.9,
    "spread_bp": -1.0,
    "on_rrp": 0.152,
    "srp": 0.005,
-   "tga_dts": 912.134
+   "tga_dts": 912.134,
+   "net_liq_est": 5835.859
   },
   {
    "date": "2026-11-12",
    "sofr": 3.9,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.1,
+   "tp10": 0.9656,
+   "usd_broad": 122.5433,
+   "usdjpy": 159.6,
+   "iorb": 3.9,
    "spread_bp": 0.0,
    "on_rrp": 0.25,
    "srp": 0.001,
-   "tga_dts": 933.127
+   "tga_dts": 933.127,
+   "net_liq_est": 5825.49
   },
   {
    "date": "2026-11-13",
    "sofr": 3.9,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.15,
+   "tp10": 0.9864,
+   "usd_broad": 122.6503,
+   "usdjpy": 159.93,
+   "iorb": 3.9,
    "spread_bp": 0.0,
    "on_rrp": 0.325,
    "srp": 0.0,
-   "tga_dts": 924.618
+   "tga_dts": 924.618,
+   "net_liq_est": 5833.924
   },
   {
    "date": "2026-11-16",
    "sofr": 3.93,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.12,
+   "tp10": 0.9724,
+   "usd_broad": 122.8617,
+   "usdjpy": 159.65,
+   "iorb": 3.9,
    "spread_bp": 3.0,
    "on_rrp": 0.182,
    "srp": 0.002,
-   "tga_dts": 895.774
+   "tga_dts": 895.774,
+   "net_liq_est": 5862.911
   },
   {
    "date": "2026-11-17",
    "sofr": 3.92,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.1,
+   "tp10": 0.9613,
+   "usd_broad": 122.6097,
+   "usdjpy": 159.27,
+   "iorb": 3.9,
    "spread_bp": 2.0,
    "on_rrp": 0.351,
    "srp": 0.104,
-   "tga_dts": 921.222
+   "tga_dts": 921.222,
+   "net_liq_est": 5837.294
   },
   {
    "date": "2026-11-18",
    "sofr": 3.9,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.07,
+   "tp10": 0.9476,
+   "usd_broad": 123.1376,
+   "usdjpy": 159.25,
+   "iorb": 3.9,
    "spread_bp": 0.0,
    "on_rrp": 0.331,
    "srp": 0.0,
-   "tga_dts": 892.31
+   "tga_dts": 892.31,
+   "net_liq_est": 5848.811
   },
   {
    "date": "2026-11-19",
    "sofr": 3.91,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 5.04,
+   "tp10": 0.9333,
+   "usd_broad": 123.5253,
+   "usdjpy": 159.76,
+   "iorb": 3.9,
    "spread_bp": 1.0,
    "on_rrp": 0.405,
    "srp": 0.003,
-   "tga_dts": 891.223
+   "tga_dts": 891.223,
+   "net_liq_est": 5849.824
   },
   {
    "date": "2026-11-20",
    "sofr": 3.92,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.92,
+   "tp10": 0.8888,
+   "usd_broad": 123.5978,
+   "usdjpy": 158.76,
+   "iorb": 3.9,
    "spread_bp": 2.0,
    "on_rrp": 0.401,
    "srp": 0.001,
-   "tga_dts": 880.764
+   "tga_dts": 880.764,
+   "net_liq_est": 5860.287
   },
   {
    "date": "2026-11-23",
    "sofr": 3.92,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.92,
+   "usd_broad": 124.0404,
+   "usdjpy": 159.28,
+   "iorb": 3.9,
    "spread_bp": 2.0,
    "on_rrp": 0.35,
    "srp": 0.0,
-   "tga_dts": 898.796
+   "tga_dts": 898.796,
+   "net_liq_est": 5842.306
   },
   {
    "date": "2026-11-24",
    "sofr": 3.94,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.91,
+   "usd_broad": 123.9998,
+   "iorb": 3.9,
    "spread_bp": 4.0,
    "on_rrp": 0.301,
    "srp": 0.002,
-   "tga_dts": 958.39
+   "tga_dts": 958.39,
+   "net_liq_est": 5782.761
   },
   {
    "date": "2026-11-25",
    "sofr": 3.95,
-   "iorb": 3.9,
    "effr": 3.88,
+   "dgs10": 4.85,
+   "usd_broad": 124.1034,
+   "iorb": 3.9,
    "spread_bp": 5.0,
    "on_rrp": 0.3,
    "srp": 0.0,
-   "tga_dts": 923.563
+   "tga_dts": 923.563,
+   "net_liq_est": 5808.181
   },
   {
    "date": "2026-11-27",
+   "sofr": 3.98,
+   "effr": 3.88,
+   "dgs10": 4.94,
+   "usd_broad": 123.9881,
    "iorb": 3.9,
+   "spread_bp": 8.0,
    "on_rrp": 0.35,
-   "srp": 23.15
+   "srp": 23.15,
+   "tga_dts": 965.602,
+   "net_liq_est": 5766.092
+  },
+  {
+   "date": "2026-11-30",
+   "iorb": 3.9,
+   "on_rrp": 0.242,
+   "srp": 41.668
   }
  ],
  "changes": {
@@ -6276,38 +8112,1199 @@
    "52w": 1.094
   }
  },
+ "changes_daily": {
+  "spread_bp": {
+   "latest": 8.0,
+   "date": "2026-11-27",
+   "kind": "abs",
+   "1d": 3.0,
+   "5d": 7.0,
+   "20d": 4.0
+  },
+  "sofr": {
+   "latest": 3.98,
+   "date": "2026-11-27",
+   "kind": "abs",
+   "1d": 0.03,
+   "5d": 0.07,
+   "20d": 0.04
+  },
+  "effr": {
+   "latest": 3.88,
+   "date": "2026-11-27",
+   "kind": "abs",
+   "1d": 0.0,
+   "5d": 0.0,
+   "20d": 0.0
+  },
+  "iorb": {
+   "latest": 3.9,
+   "date": "2026-11-30",
+   "kind": "abs",
+   "1d": 0.0,
+   "5d": 0.0,
+   "20d": 0.0
+  },
+  "on_rrp": {
+   "latest": 0.242,
+   "date": "2026-11-30",
+   "kind": "abs",
+   "1d": -0.108,
+   "5d": -0.159,
+   "20d": -0.111
+  },
+  "srp": {
+   "latest": 41.668,
+   "date": "2026-11-30",
+   "kind": "abs",
+   "1d": 18.518,
+   "5d": 41.667,
+   "20d": 41.637
+  },
+  "tga_dts": {
+   "latest": 965.602,
+   "date": "2026-11-27",
+   "kind": "abs",
+   "1d": 42.039,
+   "5d": 74.379,
+   "20d": -50.03
+  },
+  "net_liq_est": {
+   "latest": 5766.092,
+   "date": "2026-11-27",
+   "kind": "abs",
+   "1d": -42.089,
+   "5d": -83.732,
+   "20d": 36.265
+  },
+  "dgs10": {
+   "latest": 4.94,
+   "date": "2026-11-27",
+   "kind": "abs",
+   "1d": 0.09,
+   "5d": -0.1,
+   "20d": -0.11
+  },
+  "tp10": {
+   "latest": 0.8888,
+   "date": "2026-11-20",
+   "kind": "abs",
+   "1d": -0.0445,
+   "5d": -0.0976,
+   "20d": -0.0466
+  },
+  "usd_broad": {
+   "latest": 123.9881,
+   "date": "2026-11-27",
+   "kind": "pct",
+   "1d": -0.09,
+   "5d": 0.37,
+   "20d": 1.76
+  },
+  "usdjpy": {
+   "latest": 159.28,
+   "date": "2026-11-23",
+   "kind": "pct",
+   "1d": 0.33,
+   "5d": -0.23,
+   "20d": 1.54
+  }
+ },
+ "regime": {
+  "state": "stress",
+  "label": "压力",
+  "sub": "",
+  "meaning": "资金面紧张且美联储尚未回应：历史上常伴随高估值股回撤、波动上升。",
+  "watch": "美联储是否重启或加大 RMP，SRP 能否吸收压力。",
+  "level": "up",
+  "driver": {
+   "name": "TGA",
+   "raw": -92.1,
+   "effect": 92.1
+  },
+  "reasons": [
+   {
+    "q": "水位",
+    "freq": "周",
+    "text": "净流动性 4 周 +$78bn，判定为上升（阈值 ±$50bn）；最大贡献：TGA 回落 $92bn（放水）",
+    "flag": "good"
+   },
+   {
+    "q": "管道",
+    "freq": "日",
+    "flag": "bad",
+    "text": "SOFR − IORB 近 5 日有 5 天为正（≥3 天算压力），最新 +8.0bp"
+   },
+   {
+    "q": "管道",
+    "freq": "日",
+    "flag": "bad",
+    "text": "SRP 近 5 日非月末峰值 $23.1bn（> $10bn 算压力）"
+   },
+   {
+    "q": "管道",
+    "freq": "周",
+    "flag": "good",
+    "text": "准备金 $2,929bn，预警线 $2,800bn"
+   },
+   {
+    "q": "政策",
+    "freq": "月",
+    "flag": "neutral",
+    "text": "本期 RMP $0bn（2026-11-16 → 2026-12-11）：暂停中"
+   }
+  ],
+  "daily_known": true
+ },
  "signals": [
   {
    "level": "watch",
    "title": "准备金水平",
-   "detail": "$2,929bn，预警线 $2,800bn"
+   "detail": "$2,929bn，预警线 $2,800bn",
+   "freq": "周"
   },
   {
    "level": "alert",
    "title": "SOFR − IORB",
-   "detail": "近 5 个交易日有 5 天 SOFR 高于 IORB，最新 +5.0bp"
+   "detail": "近 5 个交易日有 5 天 SOFR 高于 IORB，最新 +8.0bp",
+   "freq": "日"
   },
   {
-   "level": "alert",
+   "level": "watch",
    "title": "常备回购（SRP）用量",
-   "detail": "近 10 日峰值 $23.1bn（2026-11-27）"
+   "detail": "近 10 日峰值 $41.7bn（2026-11-30，月末）",
+   "freq": "日"
   },
   {
    "level": "ok",
    "title": "净流动性 4 周变化",
-   "detail": "+$78bn"
+   "detail": "+$78bn",
+   "freq": "周"
   },
   {
    "level": "ok",
    "title": "TGA 4 周变化",
-   "detail": "−$92bn（TGA 上升会从银行体系抽走准备金）"
+   "detail": "−$92bn（TGA 上升会从银行体系抽走准备金）",
+   "freq": "周"
   },
   {
    "level": "info",
    "title": "储备管理购买（RMP）",
-   "detail": "2026-11-16 → 2026-12-11：RMP 约 $0bn，再投资约 $14bn（2026-11-24 人工更新）"
+   "detail": "2026-11-16 → 2026-12-11：RMP 约 $0bn，再投资约 $14bn（2026-11-24 人工更新）",
+   "freq": "月"
+  },
+  {
+   "level": "ok",
+   "title": "日元 20 日变化",
+   "detail": "美元兑日元 20 个交易日 +1.5%",
+   "freq": "日"
+  },
+  {
+   "level": "ok",
+   "title": "10 年期限溢价 20 日变化",
+   "detail": "-5bp（上升会压制长久期资产估值）",
+   "freq": "日"
+  },
+  {
+   "level": "ok",
+   "title": "10 年期美债收益率 20 日变化",
+   "detail": "-11bp",
+   "freq": "日"
+  },
+  {
+   "level": "ok",
+   "title": "美元广义指数 20 日变化",
+   "detail": "+1.8%（美元走强 = 全球美元流动性收紧）",
+   "freq": "日"
   }
  ],
+ "calendar": [
+  {
+   "date": "2026-11-30",
+   "kind": "month_end",
+   "dir": "波动",
+   "label": "月末：国债结算与回购需求，资金面常偏紧"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "fomc",
+   "dir": "政策",
+   "label": "FOMC 利率决议（12 月 8–9 日会议）"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "manual",
+   "dir": "政策",
+   "label": "纽约联储公布下一期国债购买计划（RMP 是否重启）"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "tax",
+   "dir": "抽水",
+   "label": "税期（企业预估税）：税款流入 TGA，通常抽走准备金"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "manual",
+   "dir": "政策",
+   "label": "Warsh 资产负债表工作组：预计年底前给出建议（具体日期未定）"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "year_end",
+   "dir": "波动",
+   "label": "年末：银行收缩资产负债表，SRP 用量通常冲高（2025 年末创 $74.6bn 纪录）"
+  },
+  {
+   "date": "2027-01-15",
+   "kind": "tax",
+   "dir": "抽水",
+   "label": "税期（个人预估税）：税款流入 TGA，通常抽走准备金"
+  },
+  {
+   "date": "2027-01-27",
+   "kind": "fomc",
+   "dir": "政策",
+   "label": "FOMC 利率决议（1 月 26–27 日会议）"
+  },
+  {
+   "date": "2027-01-29",
+   "kind": "month_end",
+   "dir": "波动",
+   "label": "月末：国债结算与回购需求，资金面常偏紧"
+  },
+  {
+   "date": "2027-02-03",
+   "kind": "qra",
+   "dir": "政策",
+   "label": "财政部季度再融资公告：发债结构影响 TGA 与期限溢价"
+  }
+ ],
+ "analysis": {
+  "equity": "ndx",
+  "name": "纳指 100",
+  "horizon_weeks": 4,
+  "window_weeks": 52,
+  "span_weeks": 156,
+  "rolling": [
+   {
+    "date": "2022-12-21",
+    "corr": 0.512
+   },
+   {
+    "date": "2022-12-28",
+    "corr": 0.529
+   },
+   {
+    "date": "2023-01-04",
+    "corr": 0.53
+   },
+   {
+    "date": "2023-01-11",
+    "corr": 0.542
+   },
+   {
+    "date": "2023-01-18",
+    "corr": 0.54
+   },
+   {
+    "date": "2023-01-25",
+    "corr": 0.527
+   },
+   {
+    "date": "2023-02-01",
+    "corr": 0.522
+   },
+   {
+    "date": "2023-02-08",
+    "corr": 0.502
+   },
+   {
+    "date": "2023-02-15",
+    "corr": 0.491
+   },
+   {
+    "date": "2023-02-22",
+    "corr": 0.489
+   },
+   {
+    "date": "2023-03-01",
+    "corr": 0.515
+   },
+   {
+    "date": "2023-03-08",
+    "corr": 0.57
+   },
+   {
+    "date": "2023-03-15",
+    "corr": 0.535
+   },
+   {
+    "date": "2023-03-22",
+    "corr": 0.519
+   },
+   {
+    "date": "2023-03-29",
+    "corr": 0.543
+   },
+   {
+    "date": "2023-04-05",
+    "corr": 0.559
+   },
+   {
+    "date": "2023-04-12",
+    "corr": 0.557
+   },
+   {
+    "date": "2023-04-19",
+    "corr": 0.546
+   },
+   {
+    "date": "2023-04-26",
+    "corr": 0.502
+   },
+   {
+    "date": "2023-05-03",
+    "corr": 0.49
+   },
+   {
+    "date": "2023-05-10",
+    "corr": 0.423
+   },
+   {
+    "date": "2023-05-17",
+    "corr": 0.429
+   },
+   {
+    "date": "2023-05-24",
+    "corr": 0.436
+   },
+   {
+    "date": "2023-05-31",
+    "corr": 0.441
+   },
+   {
+    "date": "2023-06-07",
+    "corr": 0.447
+   },
+   {
+    "date": "2023-06-14",
+    "corr": 0.43
+   },
+   {
+    "date": "2023-06-21",
+    "corr": 0.401
+   },
+   {
+    "date": "2023-06-28",
+    "corr": 0.37
+   },
+   {
+    "date": "2023-07-05",
+    "corr": 0.349
+   },
+   {
+    "date": "2023-07-12",
+    "corr": 0.349
+   },
+   {
+    "date": "2023-07-19",
+    "corr": 0.338
+   },
+   {
+    "date": "2023-07-26",
+    "corr": 0.326
+   },
+   {
+    "date": "2023-08-02",
+    "corr": 0.316
+   },
+   {
+    "date": "2023-08-09",
+    "corr": 0.319
+   },
+   {
+    "date": "2023-08-16",
+    "corr": 0.313
+   },
+   {
+    "date": "2023-08-23",
+    "corr": 0.313
+   },
+   {
+    "date": "2023-08-30",
+    "corr": 0.289
+   },
+   {
+    "date": "2023-09-06",
+    "corr": 0.278
+   },
+   {
+    "date": "2023-09-13",
+    "corr": 0.263
+   },
+   {
+    "date": "2023-09-20",
+    "corr": 0.212
+   },
+   {
+    "date": "2023-09-27",
+    "corr": 0.194
+   },
+   {
+    "date": "2023-10-04",
+    "corr": 0.185
+   },
+   {
+    "date": "2023-10-11",
+    "corr": 0.176
+   },
+   {
+    "date": "2023-10-18",
+    "corr": 0.182
+   },
+   {
+    "date": "2023-10-25",
+    "corr": 0.186
+   },
+   {
+    "date": "2023-11-01",
+    "corr": 0.179
+   },
+   {
+    "date": "2023-11-08",
+    "corr": 0.175
+   },
+   {
+    "date": "2023-11-15",
+    "corr": 0.181
+   },
+   {
+    "date": "2023-11-22",
+    "corr": 0.215
+   },
+   {
+    "date": "2023-11-29",
+    "corr": 0.223
+   },
+   {
+    "date": "2023-12-06",
+    "corr": 0.217
+   },
+   {
+    "date": "2023-12-13",
+    "corr": 0.219
+   },
+   {
+    "date": "2023-12-20",
+    "corr": 0.197
+   },
+   {
+    "date": "2023-12-27",
+    "corr": 0.177
+   },
+   {
+    "date": "2024-01-03",
+    "corr": 0.151
+   },
+   {
+    "date": "2024-01-10",
+    "corr": 0.137
+   },
+   {
+    "date": "2024-01-17",
+    "corr": 0.134
+   },
+   {
+    "date": "2024-01-24",
+    "corr": 0.139
+   },
+   {
+    "date": "2024-01-31",
+    "corr": 0.15
+   },
+   {
+    "date": "2024-02-07",
+    "corr": 0.171
+   },
+   {
+    "date": "2024-02-14",
+    "corr": 0.183
+   },
+   {
+    "date": "2024-02-21",
+    "corr": 0.184
+   },
+   {
+    "date": "2024-02-28",
+    "corr": 0.177
+   },
+   {
+    "date": "2024-03-06",
+    "corr": 0.166
+   },
+   {
+    "date": "2024-03-13",
+    "corr": 0.258
+   },
+   {
+    "date": "2024-03-20",
+    "corr": 0.263
+   },
+   {
+    "date": "2024-03-27",
+    "corr": 0.216
+   },
+   {
+    "date": "2024-04-03",
+    "corr": 0.188
+   },
+   {
+    "date": "2024-04-10",
+    "corr": 0.188
+   },
+   {
+    "date": "2024-04-17",
+    "corr": 0.258
+   },
+   {
+    "date": "2024-04-24",
+    "corr": 0.28
+   },
+   {
+    "date": "2024-05-01",
+    "corr": 0.33
+   },
+   {
+    "date": "2024-05-08",
+    "corr": 0.343
+   },
+   {
+    "date": "2024-05-15",
+    "corr": 0.354
+   },
+   {
+    "date": "2024-05-22",
+    "corr": 0.345
+   },
+   {
+    "date": "2024-05-29",
+    "corr": 0.358
+   },
+   {
+    "date": "2024-06-05",
+    "corr": 0.366
+   },
+   {
+    "date": "2024-06-12",
+    "corr": 0.392
+   },
+   {
+    "date": "2024-06-19",
+    "corr": 0.44
+   },
+   {
+    "date": "2024-06-26",
+    "corr": 0.433
+   },
+   {
+    "date": "2024-07-03",
+    "corr": 0.447
+   },
+   {
+    "date": "2024-07-10",
+    "corr": 0.435
+   },
+   {
+    "date": "2024-07-17",
+    "corr": 0.452
+   },
+   {
+    "date": "2024-07-24",
+    "corr": 0.436
+   },
+   {
+    "date": "2024-07-31",
+    "corr": 0.459
+   },
+   {
+    "date": "2024-08-07",
+    "corr": 0.397
+   },
+   {
+    "date": "2024-08-14",
+    "corr": 0.385
+   },
+   {
+    "date": "2024-08-21",
+    "corr": 0.383
+   },
+   {
+    "date": "2024-08-28",
+    "corr": 0.375
+   },
+   {
+    "date": "2024-09-04",
+    "corr": 0.351
+   },
+   {
+    "date": "2024-09-11",
+    "corr": 0.347
+   },
+   {
+    "date": "2024-09-18",
+    "corr": 0.359
+   },
+   {
+    "date": "2024-09-25",
+    "corr": 0.348
+   },
+   {
+    "date": "2024-10-02",
+    "corr": 0.309
+   },
+   {
+    "date": "2024-10-09",
+    "corr": 0.273
+   },
+   {
+    "date": "2024-10-16",
+    "corr": 0.282
+   },
+   {
+    "date": "2024-10-23",
+    "corr": 0.291
+   },
+   {
+    "date": "2024-10-30",
+    "corr": 0.309
+   },
+   {
+    "date": "2024-11-06",
+    "corr": 0.316
+   },
+   {
+    "date": "2024-11-13",
+    "corr": 0.294
+   },
+   {
+    "date": "2024-11-20",
+    "corr": 0.222
+   },
+   {
+    "date": "2024-11-27",
+    "corr": 0.193
+   },
+   {
+    "date": "2024-12-04",
+    "corr": 0.188
+   },
+   {
+    "date": "2024-12-11",
+    "corr": 0.182
+   },
+   {
+    "date": "2024-12-18",
+    "corr": 0.18
+   },
+   {
+    "date": "2024-12-25",
+    "corr": 0.173
+   },
+   {
+    "date": "2025-01-01",
+    "corr": 0.211
+   },
+   {
+    "date": "2025-01-08",
+    "corr": 0.193
+   },
+   {
+    "date": "2025-01-15",
+    "corr": 0.186
+   },
+   {
+    "date": "2025-01-22",
+    "corr": 0.172
+   },
+   {
+    "date": "2025-01-29",
+    "corr": 0.17
+   },
+   {
+    "date": "2025-02-05",
+    "corr": 0.168
+   },
+   {
+    "date": "2025-02-12",
+    "corr": 0.18
+   },
+   {
+    "date": "2025-02-19",
+    "corr": 0.182
+   },
+   {
+    "date": "2025-02-26",
+    "corr": 0.138
+   },
+   {
+    "date": "2025-03-05",
+    "corr": 0.078
+   },
+   {
+    "date": "2025-03-12",
+    "corr": -0.04
+   },
+   {
+    "date": "2025-03-19",
+    "corr": -0.116
+   },
+   {
+    "date": "2025-03-26",
+    "corr": -0.138
+   },
+   {
+    "date": "2025-04-02",
+    "corr": -0.155
+   },
+   {
+    "date": "2025-04-09",
+    "corr": -0.159
+   },
+   {
+    "date": "2025-04-16",
+    "corr": -0.155
+   },
+   {
+    "date": "2025-04-23",
+    "corr": -0.133
+   },
+   {
+    "date": "2025-04-30",
+    "corr": -0.154
+   },
+   {
+    "date": "2025-05-07",
+    "corr": -0.181
+   },
+   {
+    "date": "2025-05-14",
+    "corr": -0.205
+   },
+   {
+    "date": "2025-05-21",
+    "corr": -0.183
+   },
+   {
+    "date": "2025-05-28",
+    "corr": -0.131
+   },
+   {
+    "date": "2025-06-04",
+    "corr": -0.107
+   },
+   {
+    "date": "2025-06-11",
+    "corr": -0.099
+   },
+   {
+    "date": "2025-06-18",
+    "corr": -0.098
+   },
+   {
+    "date": "2025-06-25",
+    "corr": -0.082
+   },
+   {
+    "date": "2025-07-02",
+    "corr": -0.072
+   },
+   {
+    "date": "2025-07-09",
+    "corr": -0.068
+   },
+   {
+    "date": "2025-07-16",
+    "corr": -0.064
+   },
+   {
+    "date": "2025-07-23",
+    "corr": -0.059
+   },
+   {
+    "date": "2025-07-30",
+    "corr": -0.08
+   },
+   {
+    "date": "2025-08-06",
+    "corr": -0.08
+   },
+   {
+    "date": "2025-08-13",
+    "corr": -0.084
+   },
+   {
+    "date": "2025-08-20",
+    "corr": -0.084
+   },
+   {
+    "date": "2025-08-27",
+    "corr": -0.078
+   },
+   {
+    "date": "2025-09-03",
+    "corr": -0.061
+   },
+   {
+    "date": "2025-09-10",
+    "corr": -0.052
+   },
+   {
+    "date": "2025-09-17",
+    "corr": -0.081
+   },
+   {
+    "date": "2025-09-24",
+    "corr": -0.086
+   },
+   {
+    "date": "2025-10-01",
+    "corr": -0.091
+   },
+   {
+    "date": "2025-10-08",
+    "corr": -0.084
+   },
+   {
+    "date": "2025-10-15",
+    "corr": -0.085
+   },
+   {
+    "date": "2025-10-22",
+    "corr": -0.081
+   },
+   {
+    "date": "2025-10-29",
+    "corr": -0.099
+   },
+   {
+    "date": "2025-11-05",
+    "corr": -0.1
+   },
+   {
+    "date": "2025-11-12",
+    "corr": -0.102
+   },
+   {
+    "date": "2025-11-19",
+    "corr": -0.103
+   },
+   {
+    "date": "2025-11-26",
+    "corr": -0.114
+   },
+   {
+    "date": "2025-12-03",
+    "corr": -0.114
+   },
+   {
+    "date": "2025-12-10",
+    "corr": -0.121
+   },
+   {
+    "date": "2025-12-17",
+    "corr": -0.123
+   },
+   {
+    "date": "2025-12-24",
+    "corr": -0.126
+   },
+   {
+    "date": "2025-12-31",
+    "corr": -0.157
+   },
+   {
+    "date": "2026-01-07",
+    "corr": -0.155
+   },
+   {
+    "date": "2026-01-14",
+    "corr": -0.144
+   },
+   {
+    "date": "2026-01-21",
+    "corr": -0.137
+   },
+   {
+    "date": "2026-01-28",
+    "corr": -0.144
+   },
+   {
+    "date": "2026-02-04",
+    "corr": -0.133
+   },
+   {
+    "date": "2026-02-11",
+    "corr": -0.126
+   },
+   {
+    "date": "2026-02-18",
+    "corr": -0.128
+   },
+   {
+    "date": "2026-02-25",
+    "corr": -0.131
+   },
+   {
+    "date": "2026-03-04",
+    "corr": -0.102
+   },
+   {
+    "date": "2026-03-11",
+    "corr": -0.03
+   },
+   {
+    "date": "2026-03-18",
+    "corr": 0.042
+   },
+   {
+    "date": "2026-03-25",
+    "corr": 0.063
+   },
+   {
+    "date": "2026-04-01",
+    "corr": 0.067
+   },
+   {
+    "date": "2026-04-08",
+    "corr": 0.067
+   },
+   {
+    "date": "2026-04-15",
+    "corr": 0.045
+   },
+   {
+    "date": "2026-04-22",
+    "corr": -0.041
+   },
+   {
+    "date": "2026-04-29",
+    "corr": -0.133
+   },
+   {
+    "date": "2026-05-06",
+    "corr": -0.177
+   },
+   {
+    "date": "2026-05-13",
+    "corr": -0.115
+   },
+   {
+    "date": "2026-05-20",
+    "corr": -0.098
+   },
+   {
+    "date": "2026-05-27",
+    "corr": -0.124
+   },
+   {
+    "date": "2026-06-03",
+    "corr": -0.171
+   },
+   {
+    "date": "2026-06-10",
+    "corr": -0.179
+   },
+   {
+    "date": "2026-06-17",
+    "corr": -0.172
+   },
+   {
+    "date": "2026-06-24",
+    "corr": -0.175
+   },
+   {
+    "date": "2026-07-01",
+    "corr": -0.183
+   },
+   {
+    "date": "2026-07-08",
+    "corr": -0.177
+   },
+   {
+    "date": "2026-07-15",
+    "corr": -0.202
+   },
+   {
+    "date": "2026-07-22",
+    "corr": -0.213
+   },
+   {
+    "date": "2026-07-29",
+    "corr": -0.15
+   },
+   {
+    "date": "2026-08-05",
+    "corr": -0.142
+   },
+   {
+    "date": "2026-08-12",
+    "corr": -0.132
+   },
+   {
+    "date": "2026-08-19",
+    "corr": -0.134
+   },
+   {
+    "date": "2026-08-26",
+    "corr": -0.13
+   },
+   {
+    "date": "2026-09-02",
+    "corr": -0.138
+   },
+   {
+    "date": "2026-09-09",
+    "corr": -0.159
+   },
+   {
+    "date": "2026-09-16",
+    "corr": -0.137
+   },
+   {
+    "date": "2026-09-23",
+    "corr": -0.124
+   },
+   {
+    "date": "2026-09-30",
+    "corr": -0.105
+   },
+   {
+    "date": "2026-10-07",
+    "corr": -0.095
+   },
+   {
+    "date": "2026-10-14",
+    "corr": -0.085
+   },
+   {
+    "date": "2026-10-21",
+    "corr": -0.088
+   },
+   {
+    "date": "2026-10-28",
+    "corr": -0.06
+   },
+   {
+    "date": "2026-11-04",
+    "corr": -0.032
+   },
+   {
+    "date": "2026-11-11",
+    "corr": -0.014
+   },
+   {
+    "date": "2026-11-18",
+    "corr": -0.027
+   },
+   {
+    "date": "2026-11-25",
+    "corr": -0.049
+   }
+  ],
+  "leadlag": [
+   {
+    "k": -8,
+    "corr": 0.033,
+    "n": 156
+   },
+   {
+    "k": -7,
+    "corr": 0.002,
+    "n": 156
+   },
+   {
+    "k": -6,
+    "corr": 0.015,
+    "n": 156
+   },
+   {
+    "k": -5,
+    "corr": 0.037,
+    "n": 156
+   },
+   {
+    "k": -4,
+    "corr": 0.105,
+    "n": 156
+   },
+   {
+    "k": -3,
+    "corr": 0.14,
+    "n": 156
+   },
+   {
+    "k": -2,
+    "corr": 0.161,
+    "n": 156
+   },
+   {
+    "k": -1,
+    "corr": 0.082,
+    "n": 156
+   },
+   {
+    "k": 0,
+    "corr": -0.034,
+    "n": 156
+   },
+   {
+    "k": 1,
+    "corr": -0.148,
+    "n": 155
+   },
+   {
+    "k": 2,
+    "corr": -0.208,
+    "n": 154
+   },
+   {
+    "k": 3,
+    "corr": -0.224,
+    "n": 153
+   },
+   {
+    "k": 4,
+    "corr": -0.148,
+    "n": 152
+   },
+   {
+    "k": 5,
+    "corr": -0.057,
+    "n": 151
+   },
+   {
+    "k": 6,
+    "corr": -0.032,
+    "n": 150
+   },
+   {
+    "k": 7,
+    "corr": 0.026,
+    "n": 149
+   },
+   {
+    "k": 8,
+    "corr": 0.008,
+    "n": 148
+   }
+  ],
+  "best": {
+   "k": 3,
+   "corr": -0.224,
+   "n": 153
+  }
+ },
  "manual": {
   "rmp": {
    "period": "2026-11-16 → 2026-12-11",
@@ -6318,20 +9315,14 @@
   },
   "events": [
    {
-    "date": "2026-12-09",
-    "label": "FOMC 利率决议（12 月 8–9 日会议）"
-   },
-   {
     "date": "2026-12-11",
+    "dir": "政策",
     "label": "纽约联储公布下一期国债购买计划（RMP 是否重启）"
    },
    {
     "date": "2026-12-31",
-    "label": "年末：SRP 用量通常冲高，去年峰值 $74.6bn"
-   },
-   {
-    "date": "2026-12-31",
-    "label": "Warsh 资产负债表工作组：预计年底前给出建议（日期未定）"
+    "dir": "政策",
+    "label": "Warsh 资产负债表工作组：预计年底前给出建议（具体日期未定）"
    }
   ]
  }
