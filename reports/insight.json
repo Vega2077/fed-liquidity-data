@@ -1,8 +1,8 @@
 {
-  "written_at": "2026-12-01",
-  "data_generated_at": "2026-12-01T07:11:09Z",
-  "data_latest_week": "2026-11-25",
-  "data_latest_day": "2026-11-30",
+  "written_at": "2026-12-04",
+  "data_generated_at": "2026-12-04T01:16:46Z",
+  "data_latest_week": "2026-12-02",
+  "data_latest_day": "2026-12-03",
   "regime_state": "stress",
   "alert_count": 1,
   "author": "AI-in-the-loop"
