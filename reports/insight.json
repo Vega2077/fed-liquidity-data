@@ -1,9 +1,9 @@
 {
-  "written_at": "2026-12-17",
-  "data_generated_at": "2026-12-17T02:45:37Z",
-  "data_latest_week": "2026-12-09",
-  "data_latest_day": "2026-12-17",
-  "regime_state": "tailwind",
-  "alert_count": 0,
+  "written_at": "2026-12-20",
+  "data_generated_at": "2026-12-18T19:09:48Z",
+  "data_latest_week": "2026-12-16",
+  "data_latest_day": "2026-12-18",
+  "regime_state": "support",
+  "alert_count": 1,
   "author": "AI-in-the-loop"
 }
