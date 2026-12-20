@@ -1,6 +1,6 @@
 {
- "ok": false,
- "checked_at": "2026-12-20T13:24:15Z",
- "run_id": "50630717984",
- "failed_step": "fetch"
+ "ok": true,
+ "checked_at": "2026-12-20T13:24:47Z",
+ "data_generated_at": "2026-12-20T13:24:44Z",
+ "run_id": "50630767562"
 }
